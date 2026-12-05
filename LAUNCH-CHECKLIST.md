@@ -5,7 +5,7 @@
 
 ## Details to supply
 - [x] Operator: Craig MacKenzie, an individual (5 December 2026). Update when a company takes over the app.
-- [ ] Location: state and country, and the legal jurisdiction that applies
+- [x] Location: Queensland, Australia (5 December 2026)
 - [ ] Privacy contact email (also used on `about.html` under Contact and support)
 - [ ] Support contact for the tester
 - [ ] Effective date and last-updated date
@@ -15,9 +15,9 @@
 ## Facts to verify in the Firebase console (project `breathe-strong-a0c3a`)
 - [ ] Database hosting region
 - [ ] Database security rules: each user can read and write only their own document
-- [ ] Who has administrator access, and whether they can read users' health records
+- [x] Administrator access: the operator only; he can technically read records, and the policy says so (sections 3 and 7)
 - [ ] Encryption arrangements you are prepared to state
-- [ ] Cloud retention period, including inactive accounts
+- [x] Cloud retention: until the user deletes the account; no automatic deletion of inactive accounts
 - [ ] Backup retention
 - [x] Scope of "Delete my account": since 5 December 2026 the app deletes the rankings entry, the records
       document, the phone copy and the Firebase Authentication sign-in account. The policy says so (section 9).
@@ -28,7 +28,7 @@ Checked during drafting: a signed-out request to read a user document was refuse
 (permission denied). That is one check, not a review of the rules.
 
 ## Hosting move to Cloudflare
-The draft policy and `about.html` already say the website is hosted through Cloudflare.
+The policy says the website is on GitHub Pages at present and is moving to Cloudflare. Update section 2 and section 10 once the move is done. `about.html` already says Cloudflare.
 - [ ] Connect this repository in Cloudflare (Workers & Pages, create a Pages project, no build
       command, output directory `/`)
 - [ ] Confirm Cloudflare Web Analytics is OFF, or update section 11 of the policy to disclose it
@@ -49,7 +49,7 @@ rankings and the consent record. These were written from the app's code and shou
 
 ## Legal review
 - [ ] Assess obligations under Australian privacy law for health information; no compliance is claimed
-- [ ] Decide whether users outside Australia are actively targeted (EU, UK or other obligations)
+- [ ] The app will be available worldwide (owner, 5 December 2026). Get EU and UK obligations for health information assessed before marketing there; section 12 states the facts only and claims no compliance
 - [ ] Confirm there are no other service providers, analytics or tracking tools
 - [ ] Remove the `noindex` tag and the draft notice from `privacy.html` when final
 
