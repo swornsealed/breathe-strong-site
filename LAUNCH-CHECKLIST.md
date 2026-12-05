@@ -14,9 +14,9 @@
 
 ## Facts to verify in the Firebase console (project `breathe-strong-a0c3a`)
 - [ ] Database hosting region
-- [ ] Database security rules: each user can read and write only their own document
+- [x] Database security rules: read on 5 December 2026. `users/{uid}` is readable and writable only by that account; `rankings` is public to read and owner-only to write; `consents` is create-only. The policy says so (section 7).
 - [x] Administrator access: the operator only; he can technically read records, and the policy says so (sections 3 and 7)
-- [ ] Encryption arrangements you are prepared to state
+- [x] Encryption: the policy states only Firebase's defaults (encrypted connection, encrypted at rest by Google)
 - [x] Cloud retention: until the user deletes the account; no automatic deletion of inactive accounts
 - [ ] Backup retention
 - [x] Scope of "Delete my account": since 5 December 2026 the app deletes the rankings entry, the records
