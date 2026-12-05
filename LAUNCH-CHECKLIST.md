@@ -19,9 +19,10 @@
 - [ ] Encryption arrangements you are prepared to state
 - [ ] Cloud retention period, including inactive accounts
 - [ ] Backup retention
-- [ ] Scope of "Delete my account data": the tester's code deletes the records document and the
-      phone copy and signs the user out; it does not appear to delete the Firebase Authentication
-      sign-in record (Google identifier and email). Decide how those are removed.
+- [x] Scope of "Delete my account": since 5 December 2026 the app deletes the rankings entry, the records
+      document, the phone copy and the Firebase Authentication sign-in account. The policy says so (section 9).
+- [ ] Whether the project keeps database backups after a deletion, and for how long (section 9)
+- [ ] Sign in with Apple: revoke the Apple login on deletion (needs a Sign in with Apple key in Firebase)
 
 Checked during drafting: a signed-out request to read a user document was refused by the database
 (permission denied). That is one check, not a review of the rules.
@@ -37,6 +38,14 @@ The draft policy and `about.html` already say the website is hosted through Clou
       GitHub Pages (sections 2 and 10). If it moves, Google sign-in needs the new domain added in
       Firebase Authentication's authorised domains.
 - [ ] Switch off GitHub Pages for this repository, or redirect it, once Cloudflare is live
+
+## iPhone app (added 5 December 2026)
+The policy now covers the iPhone app: Sign in with Apple, the overnight sleep recorder, Apple Health, the world
+rankings and the consent record. These were written from the app's code and should be read by the owner.
+- [ ] Read sections 2, 5, 8, 9 and 10 and confirm they match how the app behaves
+- [ ] Confirm the consent record (Firestore `consents`) is to be kept after an account is deleted, as section 8 says
+- [ ] Link the final policy from inside the app (sign-in screen and Settings) and enter its address in App Store Connect
+- [ ] Complete App Privacy in App Store Connect to match section 2
 
 ## Legal review
 - [ ] Assess obligations under Australian privacy law for health information; no compliance is claimed
