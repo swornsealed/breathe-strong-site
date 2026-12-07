@@ -251,8 +251,15 @@ ol.days[hidden]{display:none}
 @media (max-width:480px){.days li{flex-wrap:wrap}.days .t{flex:1 1 100%;margin:0 0 0 66px;text-align:left}}
 
 /* the app */
+.appkey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:0 0 22px}
+.appkey>div{border-top:3px solid var(--acc);padding-top:16px}
+.appkey h3{font-size:var(--h-s);margin-bottom:10px}
+.appkey p{color:var(--mut);margin:0}
+.appstatus{color:var(--mut);max-width:46em;margin:0 0 clamp(28px,4vw,44px)}
+.appstatus b{color:var(--ink);font-weight:600}
+@media (max-width:860px){.appkey{grid-template-columns:1fr;row-gap:24px}}
 .railhead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
-.arrows{display:flex;gap:10px;margin-bottom:36px}
+.arrows{display:flex;gap:10px;justify-content:flex-end;margin-bottom:18px}
 .arrows button{width:52px;height:52px;border-radius:6px;border:1px solid var(--edge);background:transparent;color:var(--ink);font-size:var(--t-lede);cursor:pointer}
 .arrows button:hover{border-color:var(--ink)}
 .rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(20px,calc((100vw - 1120px)/2)) 22px;scrollbar-width:thin;scrollbar-color:var(--edge) transparent}
