@@ -1,5 +1,7 @@
 # Breathe Strong membership: proposed payment and access architecture
 
+> **Superseded in part, 7 December 2026.** The owner has decided that membership is sold inside the app: through Apple in-app purchase on iPhone and Google Play billing on Android. The website does not take payment. The card-processor design below is kept for reference only. The account, access-control and cancellation points still apply, with Apple and Google as the source of truth for whether a subscription is active.
+
 Status: proposal for owner approval. Nothing here is built. The website's trial buttons are
 disabled until every item under "Before switching on" is done.
 
