@@ -1,6 +1,6 @@
 # Breathe Strong website
 
-Static site with no build step. Currently on GitHub Pages at `/breathe-strong-site/`; moving to Cloudflare. All paths are relative, so it works at either address.
+Static site with no build step. Served by GitHub Pages at `breathestrong.com.au` (the `CNAME` file), with DNS and email forwarding on Cloudflare, the same arrangement as lotwarden.com.au. Setup steps: `docs/domain-and-email.md`. All paths are relative.
 
 - `index.html`: homepage
 - `privacy.html`: draft Privacy Policy (see `LAUNCH-CHECKLIST.md` for what is still to be confirmed)

@@ -26,17 +26,19 @@
 Checked during drafting: a signed-out request to read a user document was refused by the database
 (permission denied). That is one check, not a review of the rules.
 
-## Hosting move to Cloudflare
-The draft policy and `about.html` already say the website is hosted through Cloudflare.
-- [ ] Connect this repository in Cloudflare (Workers & Pages, create a Pages project, no build
-      command, output directory `/`)
-- [ ] Confirm Cloudflare Web Analytics is OFF, or update section 11 of the policy to disclose it
-- [ ] Replace `https://swornsealed.github.io/breathe-strong-site/` in the `canonical` and `og:url`
-      tags of `index.html`, `about.html`, `privacy.html` and `program.html` with the new address
-- [ ] Decide whether the tester app also moves. The policy currently says it is served from
-      GitHub Pages (sections 2 and 10). If it moves, Google sign-in needs the new domain added in
-      Firebase Authentication's authorised domains.
-- [ ] Switch off GitHub Pages for this repository, or redirect it, once Cloudflare is live
+## Domain and email (breathestrong.com.au)
+Same arrangement as lotwarden.com.au: GitHub Pages serves the site, Cloudflare runs the DNS and
+forwards email. Steps are in `docs/domain-and-email.md`.
+- [ ] Register `breathestrong.com.au`
+- [ ] Add it to Cloudflare, switch the nameservers, add the DNS records
+- [ ] Turn on Email Routing and forward `hello@breathestrong.com.au` to the owner's inbox
+- [ ] Only then publish the branch that carries the `CNAME` file (publishing it earlier takes the
+      current github.io address offline)
+- [ ] In the repository's Pages settings, wait for the certificate and tick Enforce HTTPS
+- [ ] Confirm Cloudflare Web Analytics is OFF for this domain, or update section 11 of the policy
+- [ ] Send a test email to hello@ and check the old github.io address redirects
+- [ ] The tester app stays at `swornsealed.github.io/breathe-strong`. If it later moves to a
+      subdomain, add that domain to Firebase Authentication's authorised domains first.
 
 ## Legal review
 - [ ] Assess obligations under Australian privacy law for health information; no compliance is claimed

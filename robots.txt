@@ -1,0 +1,5 @@
+# Breathe Strong, breathestrong.com.au
+User-agent: *
+Allow: /
+
+Sitemap: https://breathestrong.com.au/sitemap.xml
