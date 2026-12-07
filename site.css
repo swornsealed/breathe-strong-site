@@ -1,7 +1,7 @@
-/* Breathe Strong website. Charcoal background, chalk text, orange for actions and the lines that matter,
-   sage for progress, amber for cautions. Sections are deliberately not built from one template:
+/* Breathe Strong website, in the app's colours. Navy background, chalk text, gold for actions and the lines
+   that matter, steel blue for progress, copper for cautions. Sections are deliberately not built from one template:
    each has its own layout, and plain text and rules are preferred to boxes. */
-:root{color-scheme:dark;--bg:#17181B;--card:#24272C;--deep:#0F1012;--ink:#F2F0EC;--mut:#E6E3DD;--dim:#BEBBB5;--acc:#FF5A1F;--acct:#FF7A45;--amb:#E8B04B;--air:#7FB7A4;--line:#3A3D43;--edge:#4A4E55;--b:0}
+:root{color-scheme:dark;--bg:#0E1420;--card:#18202E;--deep:#0A0F18;--ink:#F2F0EC;--mut:#DDE2EA;--dim:#AEB6C2;--acc:#E9B949;--acct:#F2CC6B;--amb:#D98A55;--air:#7E9CC4;--line:#2E3A4E;--edge:#3F4C62;--b:0}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg);scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -37,7 +37,7 @@ section{padding:96px 0}
 @media (max-width:760px){section{padding:64px 0}.sechead{margin-bottom:26px}body{font-size:18.5px}}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:58px;padding:8px 30px;border-radius:6px;background:var(--acc);color:#17181B;font:800 22px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none;letter-spacing:.3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:58px;padding:8px 30px;border-radius:6px;background:var(--acc);color:#0E1420;font:800 22px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none;letter-spacing:.3px}
 .btn:hover{background:var(--acct)}
 .btn2{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:58px;padding:8px 26px;border-radius:6px;border:1px solid var(--edge);color:var(--ink);font:800 20px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.3px;text-decoration:none}
 .btn2:hover{border-color:var(--ink)}
@@ -46,7 +46,7 @@ section{padding:96px 0}
 
 /* header */
 header{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-header.solid,header.static{background:rgba(23,24,27,.94);backdrop-filter:blur(8px);border-color:var(--line)}
+header.solid,header.static{background:rgba(14,20,32,.94);backdrop-filter:blur(8px);border-color:var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
 .logo{font:800 24px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--ink);text-decoration:none;letter-spacing:.5px;white-space:nowrap}
 .logo b{color:var(--acc)}
@@ -81,9 +81,9 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .hook em{font-style:normal;color:var(--acc)}
 .note{margin:18px 0 0;border-left:3px solid var(--air);padding:2px 0 2px 16px;color:var(--mut);max-width:34em;font-size:17px}
 .ringbox{position:relative;justify-self:center;width:min(400px,80vw);aspect-ratio:1;display:grid;place-items:center}
-.ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--air);transform:scale(calc(.8 + .2*var(--b)));box-shadow:0 0 calc(30px + 70px*var(--b)) rgba(127,183,164,calc(.12 + .28*var(--b))),inset 0 0 calc(20px + 60px*var(--b)) rgba(127,183,164,calc(.05 + .14*var(--b)))}
-.ring.r2{inset:9%;border-color:rgba(127,183,164,.35);box-shadow:none;transform:scale(calc(.78 + .24*var(--b)))}
-.ring.r3{inset:-9%;border:1px dashed rgba(127,183,164,.25);box-shadow:none;transform:scale(calc(.86 + .14*var(--b)))}
+.ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--air);transform:scale(calc(.8 + .2*var(--b)));box-shadow:0 0 calc(30px + 70px*var(--b)) rgba(126,156,196,calc(.12 + .28*var(--b))),inset 0 0 calc(20px + 60px*var(--b)) rgba(126,156,196,calc(.05 + .14*var(--b)))}
+.ring.r2{inset:9%;border-color:rgba(126,156,196,.35);box-shadow:none;transform:scale(calc(.78 + .24*var(--b)))}
+.ring.r3{inset:-9%;border:1px dashed rgba(126,156,196,.25);box-shadow:none;transform:scale(calc(.86 + .14*var(--b)))}
 .ringbox img{position:relative;width:64%}
 .breath{position:absolute;left:0;right:0;bottom:-46px;text-align:center;font:800 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:3px;color:var(--air)}
 .breath small{display:block;font:500 14px Barlow,sans-serif;letter-spacing:.3px;text-transform:none;color:var(--dim)}
@@ -232,7 +232,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .sub3{font:600 15px/1.3 Barlow,sans-serif;letter-spacing:.08em;color:var(--dim);margin:34px 0 12px}
 .lvpick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
 .lvpick button{min-height:46px;padding:0 18px;border-radius:6px;border:1px solid var(--edge);background:transparent;color:var(--mut);font:600 17px Barlow,sans-serif;cursor:pointer}
-.lvpick button[aria-pressed=true]{color:#17181B;font-weight:700}
+.lvpick button[aria-pressed=true]{color:#0E1420;font-weight:700}
 .lvpick .lf[aria-pressed=true]{background:var(--air);border-color:var(--air)}
 .lvpick .ls[aria-pressed=true]{background:var(--amb);border-color:var(--amb)}
 .lvpick .la[aria-pressed=true]{background:var(--acc);border-color:var(--acc)}
@@ -257,7 +257,7 @@ ol.days[hidden]{display:none}
 .arrows button:hover{border-color:var(--ink)}
 .rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(20px,calc((100vw - 1120px)/2)) 22px;scrollbar-width:thin;scrollbar-color:var(--edge) transparent}
 .shot{flex:0 0 min(270px,72vw);scroll-snap-align:center;margin:0}
-.phone{border-radius:34px;border:7px solid #2B2E33;background:var(--bg);overflow:hidden}
+.phone{border-radius:34px;border:7px solid #1F2939;background:var(--bg);overflow:hidden}
 .phone img{width:100%}
 .shot figcaption{padding:14px 4px 0}
 .shot figcaption b{display:block;font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}
@@ -266,7 +266,7 @@ ol.days[hidden]{display:none}
 @media (max-width:560px){.arrows{display:none}}
 .moves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
 .moves figure{margin:0}
-.moves .pic{background:#101216}
+.moves .pic{background:#0A0F18}
 .moves .pic img{display:block;width:100%;height:auto}
 .moves figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
 .moves figcaption b{font-weight:600}
@@ -283,7 +283,7 @@ ol.days[hidden]{display:none}
 @media (max-width:760px){.plans{grid-template-columns:1fr}}
 .plan{background:var(--card);border-radius:8px;padding:28px;display:flex;flex-direction:column;border:2px solid transparent;position:relative}
 .plan.best{border-color:var(--acc)}
-.plan .rec{align-self:flex-start;font:600 14px/1 Barlow,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#17181B;background:var(--acc);border-radius:4px;padding:7px 11px;margin-bottom:14px}
+.plan .rec{align-self:flex-start;font:600 14px/1 Barlow,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#0E1420;background:var(--acc);border-radius:4px;padding:7px 11px;margin-bottom:14px}
 .plan h3{font-size:30px}
 .plan .pitch{color:var(--air);font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:8px 0 14px}
 .plan .price{display:flex;align-items:baseline;gap:10px;margin:0}
