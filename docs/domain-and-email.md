@@ -8,9 +8,17 @@ Do the steps in this order. Step 5 must come after steps 1 to 3: once the `CNAME
 published, the old `swornsealed.github.io/breathe-strong-site` address redirects to the new
 domain, so the domain has to be working first.
 
-## 1. Register the domain
-Register `breathestrong.com.au` with the registrar used for lotwarden.com.au. A `.com.au` name
-needs an ABN or ACN. Consider `breathestrong.au` as well, so nobody else can take it.
+## 1. Register the domain (done)
+`breathestrong.com.au` is registered at Porkbun, in the same account as lotwarden.com.au.
+
+| Field on the .com.au eligibility form | Entered |
+|---|---|
+| Owner Organization (registrant) | PALLADIUM LABS PTY LTD |
+| Domain Relation Type | Company |
+| Domain Identification Type | Australian Company Number |
+
+Use the same three answers for any later .au registration, with the company's ACN as the number.
+`breathestrong.au` has not been registered.
 
 ## 2. Add it to Cloudflare
 1. Cloudflare dashboard, **Add a site**, enter `breathestrong.com.au`, choose the Free plan.

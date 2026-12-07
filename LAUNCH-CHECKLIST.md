@@ -29,7 +29,7 @@ Checked during drafting: a signed-out request to read a user document was refuse
 ## Domain and email (breathestrong.com.au)
 Same arrangement as lotwarden.com.au: GitHub Pages serves the site, Cloudflare runs the DNS and
 forwards email. Steps are in `docs/domain-and-email.md`.
-- [ ] Register `breathestrong.com.au`
+- [x] Register `breathestrong.com.au` (Porkbun, registrant PALLADIUM LABS PTY LTD)
 - [ ] Add it to Cloudflare, switch the nameservers, add the DNS records
 - [ ] Turn on Email Routing and forward `hello@breathestrong.com.au` to the owner's inbox
 - [ ] Only then publish the branch that carries the `CNAME` file (publishing it earlier takes the
