@@ -457,3 +457,5 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 .hero .heroplat,.hero .note,.hero .herofacts span,.hero .herocap{font-size:var(--t-fine)}
 .hero .herofacts b{font-size:var(--h-xs)}
 .story .mychart{margin:6px 0 22px;max-width:none}
+/* the answer line is the one deliberate exception to the hero's body size */
+.hero .hook .answer{font-size:var(--t-lede);line-height:1.2}
