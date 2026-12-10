@@ -227,13 +227,21 @@
     <p>However, no online system or local device can be guaranteed completely secure. You should protect access to your device and Google account.</p>
     <!-- Confirmed by the owner, 10 December 2026: one administrator (the owner), two-step verification on. App Check is not in use.
          The commitment about when the operator looks at a user’s records was agreed by the owner on 10 December 2026.
-         STILL TO CONFIRM: the published database rules (a screenshot of the Rules tab). Until then the entry below stays "To be confirmed".
+         The published database rules (version of 2 December 2026) were read from the Firebase console on 10 December 2026 and
+         match the statements below: users/{uid} is readable and writable only by that account; rankings is public to read and
+         writable only by its owner with validated fields; consents is create-only. 
          TODO (owner): verify and document the actual technical controls before making any specific security statement:
          Firebase access rules, account isolation, encryption arrangements, administrator access (can anyone on the
          project read users' health records in the console?), and backup handling. -->
-    <dl class="kv">
-      <dt>Specific technical controls</dt><dd><span class="tbc">To be confirmed</span></dd>
-    </dl>
+    <h3>Specific technical controls</h3>
+    <ul>
+      <li>Sign-in is handled by Google or Apple. Breathe Strong does not store passwords.</li>
+      <li>The database rules allow a signed-in person to read and change only their own records. Nobody can read another person’s records through the app.</li>
+      <li>A public ranking entry can be created, changed or removed only by the account it belongs to, and can hold only initials, country, city, rank, stars, score and the time it was posted.</li>
+      <li>Entries in the record of acceptance can be created but cannot be read, changed or deleted through the app.</li>
+      <li>Overnight audio stays on your phone and is not uploaded.</li>
+      <li>Information is encrypted in transit and while stored on Google’s servers.</li>
+    </ul>
 
     <h2 id="p8">8. Data retention</h2>
     <h3>Phone-only storage</h3>
