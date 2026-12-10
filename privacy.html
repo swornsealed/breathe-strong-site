@@ -275,7 +275,7 @@
          TODO (owner): inactive accounts and backup retention. -->
     <dl class="kv">
       <dt>Cloud retention period</dt><dd>Until you delete your account or reset your data</dd>
-      <dt>Backup retention</dt><dd><span class="tbc">To be confirmed</span></dd>
+      <dt>Backup retention</dt><dd>We do not keep separate backups of the cloud database. You can make your own backup at any time, as described in section 9.</dd>
     </dl>
 
     <h2 id="p9">9. Accessing, exporting and deleting your information</h2>
@@ -287,9 +287,11 @@
       <li><b>Overnight recordings:</b> delete a night from its page in the phone app, or remove the app.</li>
       <li><b>Health app data:</b> choose “Stop using Apple Health” (or Health Connect) in Settings to remove every synced number.</li>
     </ul>
-    <!-- TODO (owner): backups. Nothing is known here about whether the cloud provider keeps backups after deletion. -->
+    <!-- Backups: the Firestore Disaster Recovery tab, read by the owner on 10 December 2026, shows point-in-time recovery and
+         scheduled backups unavailable on the current free plan, so none are kept. If the plan is upgraded and backups are
+         switched on, this section and section 8 must be updated first. -->
     <dl class="kv">
-      <dt>Whether deleted records persist in backups</dt><dd><span class="tbc">To be confirmed</span></dd>
+      <dt>Whether deleted records persist in backups</dt><dd>No, because we keep no backups. Deleted records are removed from the live database straight away. Google may take further time to clear deleted data from its own systems, under its own deletion process.</dd>
     </dl>
     <p>If you need assistance with access, correction or deletion, contact the privacy address in section 16.</p>
 
