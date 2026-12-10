@@ -57,3 +57,10 @@ See `docs/membership-architecture.md` for the proposed payment set-up.
 - [ ] Update `about.html` "Tester limitations", which still describes a free tester
 - [ ] Build and test checkout, cancellation, notifications and access control before enabling the buttons
 - [ ] Get the regulatory classification of the app assessed (for example whether it counts as a medical device); the site no longer states one
+
+## Testers
+The website promises every tester their first two months of membership free at launch.
+- [ ] Keep a list of every tester's email address (each sign-up arrives at hello@breathestrong.com.au)
+- [ ] Add each one in App Store Connect under TestFlight
+- [ ] At launch, create App Store offer codes (two months free) and Google Play promo codes, and email one to each tester
+- [ ] Decide the cut-off: the offer is for men who became testers before launch

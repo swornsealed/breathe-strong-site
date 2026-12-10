@@ -287,6 +287,7 @@ ol.days[hidden]{display:none}
 /* membership and pricing */
 .member{background:var(--bg)}
 .tester{background:var(--acc);color:#0E1420;border-radius:8px;padding:clamp(26px,4.5vw,56px);margin:0 0 26px}
+.tester h3 span{display:block}
 .tester h3{font-size:var(--h-xl);line-height:.9;letter-spacing:-.01em;margin-bottom:clamp(16px,2.4vw,26px)}
 .tester p{font-size:var(--t-lede);font-weight:500;max-width:30em;margin:0 0 10px}
 .tester .btn{background:#0E1420;color:var(--ink);margin-top:14px;min-height:66px;padding:10px 40px;font-size:var(--h-s)}
