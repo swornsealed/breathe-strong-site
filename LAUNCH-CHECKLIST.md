@@ -64,3 +64,13 @@ The website promises every tester their first two months of membership free at l
 - [ ] Add each one in App Store Connect under TestFlight
 - [ ] At launch, create App Store offer codes (two months free) and Google Play promo codes, and email one to each tester
 - [ ] Decide the cut-off: the offer is for men who became testers before launch
+
+## At launch: switch the website back from testers to the free trial
+The "Become a tester" wording is temporary, until the app is live in the stores (owner, 10 December 2026).
+- [ ] Restore the seven-day free trial wording. It was removed in commit fe75acf ("No free trial: the offer is the tester
+      program"); reversing that commit brings back the plan-card points, "How the free trial works", the two FAQ answers and
+      the closing line.
+- [ ] Change the buttons from "Become a tester" back to "Start your 7-day free trial", pointing at the App Store and Google Play
+- [ ] Remove or reword the gold "Become a tester. First two months free." block, keeping the promise to existing testers
+- [ ] Set up the seven-day trial on both plans in App Store Connect and Google Play
+- [ ] Turn the "Coming to the app stores" buttons into store links
