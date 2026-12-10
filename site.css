@@ -421,3 +421,6 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 /* desktop: keep the whole hero, facts included, on the first screen */
 @media (min-width:861px){.hero{padding:88px 0 40px}.hero h1{font-size:clamp(56px,min(10vw,11.5vh),128px);line-height:.95}.hero .tagline{font-size:clamp(26px,min(4.4vw,4.6vh),46px)}.what{font-size:var(--t-body);margin:14px 0 10px}.hero .hook{margin-bottom:18px}.herofacts{margin-top:20px}.herofacts li{padding-top:12px;padding-bottom:12px}.hero{align-items:flex-start}}
 @media (min-width:861px){.ringbox{--rw:min(460px,34vw,50vh);width:var(--rw);margin-top:calc(var(--rw)*.18 + 64px)}.herocap{bottom:calc(var(--rw)*-.18 - 40px)}}
+/* the hook: the problem on one line, a gap, then the answer larger */
+.hero .hook{max-width:34em}
+.hook .answer{margin-top:14px;font:700 var(--t-lede)/1.2 Barlow,sans-serif;color:var(--ink)}
