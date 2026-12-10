@@ -424,3 +424,21 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 /* the hook: the problem on one line, a gap, then the answer larger */
 .hero .hook{max-width:34em}
 .hook .answer{margin-top:14px;font:700 var(--t-lede)/1.2 Barlow,sans-serif;color:var(--ink)}
+/* the owner's own snore-score chart in the hero (real data, built by script) */
+.mychart{margin:26px 0 0;max-width:44em;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px 14px}
+.mychart figcaption b{display:block;font:800 var(--h-xs)/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--ink)}
+.mychart figcaption span{color:var(--mut);font-size:var(--t-fine)}
+.mychart svg{display:block;width:100%;height:auto;margin:8px 0 6px;overflow:visible}
+.mychart .g{stroke:var(--line);stroke-width:1}
+.mychart .ax{fill:var(--mut);font:500 13px Barlow,sans-serif}
+.mychart .avg{stroke:var(--air);stroke-width:1.5;stroke-dasharray:5 5}
+.mychart .ln{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.mychart .pt{fill:var(--acc);stroke:var(--card);stroke-width:2}
+.mynote{margin:0;color:var(--mut);font-size:var(--t-fine)}
+.mynote b{color:var(--ink)}
+.avgkey{display:inline-block;width:22px;border-top:2px dashed var(--air);vertical-align:middle;margin-right:8px}
+.mychart .div{stroke:var(--edge);stroke-width:1;stroke-dasharray:2 4}
+.mychart .src{fill:var(--ink);font:600 13px Barlow,sans-serif}
+.mychart .avl{fill:var(--ink);font:600 13px Barlow,sans-serif}
+.mychart .pt.p2{fill:var(--card);stroke:var(--acc);stroke-width:2.5}
+@media (max-width:560px){.mychart{padding:14px 12px 12px}.mychart .ax,.mychart .src{font-size:21px}.mychart .pt{r:6px}}
