@@ -73,9 +73,10 @@ s = io.open(R + 'index.html', encoding='utf-8').read()
 if '<!-- SNORECHART' in s:
     s = re.sub(r'      <!-- SNORECHART.*?<!-- /SNORECHART -->\n', lambda m: block, s, flags=re.S)
 else:
-    a = '      <p class="note">The aim:'
+    # the chart sits in the founder's story, straight after the paragraph about his own test
+    a = ' Here is the record.</p>\n'
     assert s.count(a) == 1
-    s = s.replace(a, block + a)
+    s = s.replace(a, a + block)
 io.open(R + 'index.html', 'w', encoding='utf-8').write(s)
 c = io.open(R + 'site.css', encoding='utf-8').read()
 CSS2 = ".mychart .sk{fill:var(--amb);stroke:var(--card);stroke-width:2}\n.mykey{margin:0 0 8px;color:var(--ink);font-size:var(--t-fine)}\n.mykey i{display:inline-block;width:11px;height:11px;margin:0 8px 0 0;vertical-align:-1px}\n.mykey .kd{border-radius:50%;border:2.5px solid var(--acc)}\n.mykey .ks{background:var(--amb);transform:rotate(45deg);margin-left:18px}\n"
