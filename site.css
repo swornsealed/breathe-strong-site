@@ -449,3 +449,10 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 .mykey .ks{background:var(--amb);transform:rotate(45deg);margin-left:18px}
 .mychart .hf{fill:var(--acc);stroke:var(--card);stroke-width:2}
 .mykey .kh{background:var(--acc);margin-left:18px}
+/* hero type: five sizes only. Label 15 (eyebrow, platform line, fact text, aim), body (description, hook, answer), 22 (buttons, fact headings), tagline, headline */
+.hero .what,.hero .hook,.hero .hook .answer{font-size:var(--t-body);line-height:1.35}
+.hero .what{font-weight:500;color:var(--ink);margin:16px 0 12px;max-width:30em}
+.hero .hook{font-weight:500;color:var(--mut);max-width:30em}
+.hero .hook .answer{font-weight:700;color:var(--ink);margin-top:12px}
+.hero .heroplat,.hero .note,.hero .herofacts span,.hero .herocap{font-size:var(--t-fine)}
+.hero .herofacts b{font-size:var(--h-xs)}
