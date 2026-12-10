@@ -1,7 +1,7 @@
 /* Breathe Strong website, in the app's colours. Navy background, chalk text, gold for actions and the lines
    that matter, steel blue for progress, copper for cautions. Sections are deliberately not built from one template:
    each has its own layout, and plain text and rules are preferred to boxes. */
-:root{color-scheme:dark;--bg:#0E1420;--card:#18202E;--deep:#0A0F18;--ink:#F2F0EC;--mut:#DDE2EA;--dim:#AEB6C2;--acc:#E9B949;--acct:#F2CC6B;--amb:#D98A55;--air:#7E9CC4;--line:#2E3A4E;--edge:#3F4C62;--t-fine:15px;--t-small:16px;--t-body:clamp(18px,2vw,20px);--t-lede:clamp(21px,2.4vw,25px);--h-xs:22px;--h-s:clamp(26px,3vw,34px);--h-m:clamp(30px,4.4vw,46px);--h-l:clamp(36px,5.6vw,62px);--h-xl:clamp(50px,10vw,128px);--b:0}
+:root{color-scheme:dark;--bg:#0E1420;--card:#18202E;--deep:#0A0F18;--ink:#F2F0EC;--mut:#DDE2EA;--dim:#AEB6C2;--acc:#E9B949;--acct:#F2CC6B;--amb:#D98A55;--air:#7E9CC4;--line:#2E3A4E;--edge:#3F4C62;--t-fine:16px;--t-small:16px;--t-body:clamp(18px,2vw,20px);--t-lede:clamp(21px,2.4vw,25px);--h-xs:22px;--h-s:clamp(26px,3vw,34px);--h-l:clamp(36px,5.6vw,62px);--h-xl:clamp(50px,min(10vw,11.5vh),128px);--b:0}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg);scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:var(--t-body)/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -24,7 +24,7 @@ section{padding:96px 0}
 .sechead{max-width:760px;margin-bottom:36px}
 .sechead p{color:var(--mut);margin-top:16px;font-size:var(--t-body)}
 .lead{color:var(--mut);font-size:var(--t-body);max-width:42em;margin:14px 0 0}
-.h2b{font-size:var(--h-m);margin-top:clamp(64px,8vw,104px)}
+.h2b{font-size:var(--h-l);margin-top:clamp(64px,8vw,104px)}
 .sub{border-top:1px solid var(--line);margin-top:clamp(56px,7vw,88px)}
 .sub .h2b{margin-top:clamp(40px,5vw,60px)}
 .fine{border-left:2px solid var(--edge);padding:2px 0 2px 16px;margin:22px 0 0;color:var(--dim);font-size:var(--t-small);max-width:52em}
@@ -72,7 +72,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(transparent,var(--deep));pointer-events:none}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;width:100%}
 .hero h1{font-size:var(--h-xl);letter-spacing:-1px}
-.tagline{font:800 var(--h-m)/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:12px 0 0;letter-spacing:.2px}
+.tagline{font:800 var(--h-s)/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:12px 0 0;letter-spacing:.2px}
 .tagline em{font-style:normal;color:var(--acc);display:block}
 .hero .sub{font:500 var(--t-small)/1.3 Barlow,sans-serif;color:var(--mut);margin:18px 0 10px;max-width:26em}
 .hook{font:600 var(--t-body)/1.3 Barlow,sans-serif;color:var(--mut);margin:0 0 22px;max-width:28em}
@@ -96,7 +96,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .heroplat svg{width:18px;height:18px;fill:var(--ink);flex:none}
 .breath{display:none;position:absolute;left:0;right:0;bottom:-92px;text-align:center;font:800 var(--h-xs) 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:3px;color:var(--air)}
 .breath small{display:block;font:500 var(--t-fine) Barlow,sans-serif;letter-spacing:.3px;text-transform:none;color:var(--dim)}
-@media (max-width:860px){.hero{padding:84px 0 40px;min-height:0}.hero .wrap{grid-template-columns:1fr}.hero h1{font-size:var(--h-xl)}.tagline{font-size:var(--h-m)}.ringbox{width:min(340px,80vw);margin:76px auto 150px;align-self:auto}.herofacts{grid-template-columns:1fr 1fr}.herofacts li{border-right:0;margin-right:0;padding-right:10px}.herofacts li:nth-child(-n+2){border-bottom:1px solid var(--line)}.hero .cta .btn,.hero .cta .btn2{flex:1 1 100%}}
+@media (max-width:860px){.hero{padding:84px 0 40px;min-height:0}.hero .wrap{grid-template-columns:1fr}.hero h1{font-size:var(--h-xl)}.tagline{font-size:var(--h-s)}.ringbox{width:min(340px,80vw);margin:76px auto 150px;align-self:auto}.herofacts{grid-template-columns:1fr 1fr}.herofacts li{border-right:0;margin-right:0;padding-right:10px}.herofacts li:nth-child(-n+2){border-bottom:1px solid var(--line)}.hero .cta .btn,.hero .cta .btn2{flex:1 1 100%}}
 
 /* the founder's story: heading in the margin, a plain column of text */
 .founder .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:start}
@@ -104,8 +104,8 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .story p{color:var(--mut);font-size:var(--t-body);margin-bottom:18px}
 .story p b{color:var(--ink);font-weight:600}
 .story .lede{color:var(--ink);font-weight:600;font-size:var(--t-lede);line-height:1.4}
-.story .pull{font:800 var(--h-m)/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--acc);border-left:4px solid var(--acc);padding-left:clamp(16px,2vw,24px);margin:clamp(36px,5vw,60px) 0;text-wrap:balance}
-.story .sign{font:800 var(--h-m)/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--ink);margin:26px 0 0}
+.story .pull{font:800 var(--h-s)/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--acc);border-left:4px solid var(--acc);padding-left:clamp(16px,2vw,24px);margin:clamp(36px,5vw,60px) 0;text-wrap:balance}
+.story .sign{font:800 var(--h-s)/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--ink);margin:26px 0 0}
 .story .sign span{display:block;font:500 var(--t-fine)/1.4 Barlow,sans-serif;letter-spacing:1px;color:var(--air);margin-top:6px}
 @media (max-width:860px){.founder .wrap{grid-template-columns:1fr;gap:24px}.founder h2{position:static}}
 
@@ -128,7 +128,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .lab{font:600 var(--t-fine)/1.3 Barlow,sans-serif;letter-spacing:.08em;color:var(--dim);margin-bottom:6px}
 .goals{list-style:none;margin:0;padding:0;counter-reset:g}
 .goals li{counter-increment:g;display:grid;grid-template-columns:44px minmax(0,1fr);padding:18px 0;border-top:1px solid var(--line);color:var(--mut);font-size:var(--t-body)}
-.goals li::before{content:counter(g);font:800 var(--h-m)/1 'Barlow Condensed',sans-serif;color:var(--acc)}
+.goals li::before{content:counter(g);font:800 var(--h-s)/1 'Barlow Condensed',sans-serif;color:var(--acc)}
 .goals li:last-child{border-bottom:1px solid var(--line)}
 .goals li:last-child::before{color:var(--dim)}
 .goals b{color:var(--ink);font-weight:600}
@@ -195,7 +195,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .stages li{display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--air);padding-top:16px}
 .stages li:nth-child(3),.stages li:nth-child(4){border-top-color:var(--acc)}
 .stages .m{font:600 var(--t-fine)/1.2 Barlow,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
-.stages b{font:800 var(--h-m)/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.stages b{font:800 var(--h-s)/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
 .stages .s{color:var(--mut);font-size:var(--t-body);line-height:1.5}
 @media (max-width:860px){.stages{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
 @media (max-width:480px){.stages{grid-template-columns:1fr}}
@@ -206,7 +206,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .wk .num{font:800 clamp(120px,24vw,280px)/.82 'Barlow Condensed',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-4px}
 .wk .of{font:800 var(--h-s)/1 'Barlow Condensed',sans-serif;color:var(--dim)}
 .phase{margin-top:18px;min-height:7em;max-width:38em}
-.phase h3{font-size:var(--h-m);color:var(--air);margin-bottom:8px}
+.phase h3{font-size:var(--h-s);color:var(--air);margin-bottom:8px}
 .phase.end h3{color:var(--acc)}
 .phase p{color:var(--mut);margin:0}
 #wkr{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:14px 0 0;background:transparent;cursor:pointer;--fill:0%;--c:var(--air)}
@@ -229,7 +229,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .lvtable{margin:clamp(22px,3vw,32px) 0 clamp(22px,3vw,32px)}
 .lvtable>div{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:8px clamp(16px,3vw,40px);padding:18px 0;border-top:1px solid var(--line);align-items:baseline}
 .lvtable>div:last-child{border-bottom:1px solid var(--line)}
-.lvtable dt{font:800 var(--h-m)/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.lvtable dt{font:800 var(--h-s)/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
 .lvtable dt span{display:block;font:600 var(--t-small)/1.3 Barlow,sans-serif;text-transform:none;margin-top:6px}
 .lvtable dd{margin:0;color:var(--mut);font-size:var(--t-body)}
 .lvtable .lf dt{color:var(--air)}.lvtable .ls dt{color:var(--amb)}.lvtable .la dt{color:var(--acct)}
@@ -305,7 +305,7 @@ ol.days[hidden]{display:none}
 .platforms{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,24px);margin-top:clamp(20px,3vw,34px)}
 .plat{background:#0E1420;color:var(--ink);border-radius:8px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;align-items:flex-start}
 .plat svg{width:72px;height:72px;fill:#fff;margin-bottom:16px}
-.plat h4{font-size:var(--h-m);line-height:1;margin:0 0 10px;color:var(--ink)}
+.plat h4{font-size:var(--h-s);line-height:1;margin:0 0 10px;color:var(--ink)}
 .plat p{font-size:var(--t-body);font-weight:400;margin:0 0 6px}
 .tester .plat .btn{background:var(--acc);color:#0E1420;margin-top:auto}
 .tester .plat .btn:hover{background:var(--acct)}
@@ -321,7 +321,7 @@ ol.days[hidden]{display:none}
 .plan{background:var(--card);border-radius:8px;padding:28px;display:flex;flex-direction:column;border:2px solid transparent;position:relative}
 .plan.best{border-color:var(--acc)}
 .plan .rec{align-self:flex-start;font:600 var(--t-fine)/1 Barlow,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#0E1420;background:var(--acc);border-radius:4px;padding:7px 11px;margin-bottom:14px}
-.plan h3{font-size:var(--h-m)}
+.plan h3{font-size:var(--h-s)}
 .plan .pitch{color:var(--air);font:800 var(--h-xs)/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:8px 0 14px}
 .plan .price{display:flex;align-items:baseline;gap:10px;margin:0}
 .plan .price b{font:800 var(--h-l)/1 'Barlow Condensed',sans-serif}
@@ -370,7 +370,7 @@ ol.days[hidden]{display:none}
 .faq details:first-of-type{border-top:1px solid var(--line)}
 .faq summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;font-weight:600;font-size:var(--t-body);position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:6px;top:14px;font:600 var(--h-m)/1 'Barlow Condensed',sans-serif;color:var(--acc)}
+.faq summary::after{content:"+";position:absolute;right:6px;top:14px;font:600 var(--h-s)/1 'Barlow Condensed',sans-serif;color:var(--acc)}
 .faq details[open] summary::after{content:"–"}
 .faq details p{color:var(--mut);max-width:44em}
 .faq details p:last-child{padding-bottom:10px}
@@ -419,7 +419,7 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 .opts ul{padding-left:20px;margin:0}
 
 /* desktop: keep the whole hero, facts included, on the first screen */
-@media (min-width:861px){.hero{padding:88px 0 40px}.hero h1{font-size:clamp(56px,min(10vw,11.5vh),128px);line-height:.95}.hero .tagline{font-size:clamp(26px,min(4.4vw,4.6vh),46px)}.what{font-size:var(--t-body);margin:14px 0 10px}.hero .hook{margin-bottom:18px}.herofacts{margin-top:20px}.herofacts li{padding-top:12px;padding-bottom:12px}.hero{align-items:flex-start}}
+@media (min-width:861px){.hero{padding:88px 0 40px}.hero h1{font-size:var(--h-xl);line-height:.95}.hero .tagline{font-size:var(--h-s)}.what{font-size:var(--t-body);margin:14px 0 10px}.hero .hook{margin-bottom:18px}.herofacts{margin-top:20px}.herofacts li{padding-top:12px;padding-bottom:12px}.hero{align-items:flex-start}}
 @media (min-width:861px){.ringbox{--rw:min(460px,34vw,50vh);width:var(--rw);margin-top:calc(var(--rw)*.18 + 64px)}.herocap{bottom:calc(var(--rw)*-.18 - 40px)}}
 /* the hook: the problem on one line, a gap, then the answer larger */
 .hero .hook{max-width:34em}
@@ -430,7 +430,7 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 .mychart figcaption span{color:var(--mut);font-size:var(--t-fine)}
 .mychart svg{display:block;width:100%;height:auto;margin:8px 0 6px;overflow:visible}
 .mychart .g{stroke:var(--line);stroke-width:1}
-.mychart .ax{fill:var(--mut);font:500 13px Barlow,sans-serif}
+.mychart .ax{fill:var(--mut);font:500 16px Barlow,sans-serif}
 .mychart .avg{stroke:var(--air);stroke-width:1.5;stroke-dasharray:5 5}
 .mychart .ln{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .mychart .pt{fill:var(--acc);stroke:var(--card);stroke-width:2}
@@ -438,10 +438,10 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 .mynote b{color:var(--ink)}
 .avgkey{display:inline-block;width:22px;border-top:2px dashed var(--air);vertical-align:middle;margin-right:8px}
 .mychart .div{stroke:var(--edge);stroke-width:1;stroke-dasharray:2 4}
-.mychart .src{fill:var(--ink);font:600 13px Barlow,sans-serif}
-.mychart .avl{fill:var(--ink);font:600 13px Barlow,sans-serif}
+.mychart .src{fill:var(--ink);font:600 16px Barlow,sans-serif}
+.mychart .avl{fill:var(--ink);font:600 16px Barlow,sans-serif}
 .mychart .pt.p2{fill:var(--card);stroke:var(--acc);stroke-width:2.5}
-@media (max-width:560px){.mychart{padding:14px 12px 12px}.mychart .ax,.mychart .src{font-size:21px}.mychart .pt{r:6px}}
+@media (max-width:560px){.mychart{padding:14px 12px 12px}.mychart .ax,.mychart .src{font-size:24px}.mychart .pt{r:6px}}
 .mychart .sk{fill:var(--amb);stroke:var(--card);stroke-width:2}
 .mykey{margin:0 0 8px;color:var(--ink);font-size:var(--t-fine)}
 .mykey i{display:inline-block;width:11px;height:11px;margin:0 8px 0 0;vertical-align:-1px}
