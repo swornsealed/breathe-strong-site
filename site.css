@@ -447,3 +447,5 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 .mykey i{display:inline-block;width:11px;height:11px;margin:0 8px 0 0;vertical-align:-1px}
 .mykey .kd{border-radius:50%;border:2.5px solid var(--acc)}
 .mykey .ks{background:var(--amb);transform:rotate(45deg);margin-left:18px}
+.mychart .hf{fill:var(--acc);stroke:var(--card);stroke-width:2}
+.mykey .kh{background:var(--acc);margin-left:18px}

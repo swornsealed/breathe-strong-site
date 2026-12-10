@@ -12,6 +12,8 @@ W, H = 560, 230
 L, Rm, T, B = 34, 14, 30, 30
 # nights the owner says he skipped the exercises on purpose (index into the whole run): 1, 3 and 9 Dec
 SKIP = {7, 9, 15}
+# the night he did half the routine, to see what it would do: 6 Dec
+HALF = {12}
 ALL = [v for p in PARTS for v in p[2]]
 n = len(ALL)
 ymax = 50
@@ -46,12 +48,14 @@ for k, (label, src, vals) in enumerate(PARTS):
         if v is not None:
             if i0 + j in SKIP:
                 g.append('<rect x="%.1f" y="%.1f" width="11" height="11" transform="rotate(45 %.1f %.1f)" class="sk"><title>%s, night %d: %d (%s). Skipped the exercises.</title></rect>' % (x(i0 + j) - 5.5, y(v) - 5.5, x(i0 + j), y(v), label, j + 1, v, src))
+            elif i0 + j in HALF:
+                g.append('<rect x="%.1f" y="%.1f" width="10" height="10" class="hf"><title>%s, night %d: %d (%s). Did half the routine.</title></rect>' % (x(i0 + j) - 5, y(v) - 5, label, j + 1, v, src))
             else:
                 g.append('<circle cx="%.1f" cy="%.1f" r="4.5" class="pt%s"><title>%s, night %d: %d (%s)</title></circle>' % (x(i0 + j), y(v), ' p2' if k else '', label, j + 1, v, src))
     i0 = i1 + 1
 alt = "Line chart of Craig's nightly snore score. " + ' '.join('%s, scored by %s: %s; average %d.' % (p[0], p[1], ', '.join(str(v) for v in p[2] if v is not None), round(mean(p[2]))) for p in PARTS)
-sk = [ALL[i] for i in sorted(SKIP)]; did = [v for i, v in enumerate(ALL) if i >= 7 and i not in SKIP]
-alt += ' Marked as nights he skipped the exercises: ' + ', '.join(str(v) for v in sk) + '.'
+sk = [ALL[i] for i in sorted(SKIP)]; did = [v for i, v in enumerate(ALL) if i >= 7 and i not in SKIP and i not in HALF]; hf = [ALL[i] for i in sorted(HALF)]
+alt += ' Marked as nights he skipped the exercises: ' + ', '.join(str(v) for v in sk) + '. Marked as the night he did half: ' + ', '.join(str(v) for v in hf) + '.'
 svg = '<svg viewBox="0 0 %d %d" role="img" aria-label="%s">%s</svg>' % (W, H, alt, ''.join(g))
 
 block = '''      <!-- SNORECHART: built by a script from the owner's own numbers. Real data, one person. Do not edit by hand.
@@ -59,11 +63,11 @@ block = '''      <!-- SNORECHART: built by a script from the owner's own numbers
       <figure class="mychart">
         <figcaption><b>Craig’s snore score, night by night</b><span>The founder’s own record. Lower is quieter.</span></figcaption>
         %s
-        <p class="mykey"><i class="kd"></i>Did the exercises<i class="ks"></i>Skipped them on purpose</p>
-        <p class="mynote">Average <b>%d</b> over the first seven nights and <b>%d</b> over the next nine. Of those nine, the six nights Craig did the exercises averaged <b>%d</b>; the three he skipped averaged <b>%d</b>. On the last of them, 9 December, he also had a couple of drinks, a late night and no training. The first seven nights were scored by another app, so the two parts are not an exact like-for-like comparison. One man’s record, not a trial. Results vary.</p>
+        <p class="mykey"><i class="kd"></i>Full routine<i class="kh"></i>Half<i class="ks"></i>Skipped on purpose</p>
+        <p class="mynote">Average <b>%d</b> over the first seven nights and <b>%d</b> over the next nine. Of those nine, the five nights Craig did the full routine averaged <b>%d</b>, the night he did half scored <b>%d</b>, and the three he skipped averaged <b>%d</b>. On the last of them, 9 December, he also had a couple of drinks, a late night and no training. The first seven nights were scored by another app, so the two parts are not an exact like-for-like comparison. One man’s record, not a trial. Results vary.</p>
       </figure>
       <!-- /SNORECHART -->
-''' % (svg, round(avgs[0]), round(avgs[1]), round(mean(did)), round(mean(sk)))
+''' % (svg, round(avgs[0]), round(avgs[1]), round(mean(did)), hf[0], round(mean(sk)))
 
 s = io.open(R + 'index.html', encoding='utf-8').read()
 if '<!-- SNORECHART' in s:
