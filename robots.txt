@@ -1,5 +1,24 @@
 # Breathe Strong, breathestrong.com.au
+# Search engines and AI assistants are welcome to read and cite this site.
+# A plain-text summary for AI assistants is at https://breathestrong.com.au/llms.txt
+
 User-agent: *
+Allow: /
+
+# AI search and assistant crawlers, named so there is no doubt they are allowed
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://breathestrong.com.au/sitemap.xml

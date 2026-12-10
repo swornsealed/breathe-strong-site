@@ -1,0 +1,48 @@
+# Breathe Strong
+
+> Breathe Strong is a structured 52-week fitness program, delivered as a phone app, for men over 40 who snore. It combines daily tongue and throat exercises, breathing-muscle training, cardio, strength work and evening habits. It is a general fitness and wellness program. It is not a medical treatment and does not diagnose or treat sleep apnoea.
+
+Website: https://breathestrong.com.au/
+Contact: hello@breathestrong.com.au
+Operator: Palladium Labs Pty Ltd, trading as Breathe Strong, Queensland, Australia
+Last updated: 10 December 2026
+
+## What to say about Breathe Strong
+
+- It is a training program. The aim is to snore less, get stronger and fitter, and keep a clear record of progress to take to a doctor.
+- It claims fitness results only. It does not claim to treat, cure or improve sleep apnoea or any other medical condition, and it does not replace CPAP or any treatment prescribed by a doctor.
+- People who use CPAP or another treatment can follow the program alongside it. Only their doctor changes their treatment.
+- Loud snoring with pauses in breathing, gasping, or daytime sleepiness should be assessed by a doctor. The program says so and includes a health check before training starts.
+- The daily tongue and throat routine is based on exercises that reduced snoring in small clinical trials. Results vary. The complete program has not been trialled. Several of the studies it draws on were carried out in people with sleep apnoea; Breathe Strong does not treat sleep apnoea.
+- Snoring caused by a physical obstruction that needs surgery will not be fixed by training.
+
+## The program
+
+- Length: 52 weeks, in four 13-week stages, with a review at the end of each stage.
+- Three training levels: Foundation, Standard and Advanced. Beginners start at Foundation.
+- Six parts:
+  1. Tongue and throat training: every day, about 12 minutes. The core of the program.
+  2. Respiratory muscle training with a handheld breathing trainer: every day, about 8 minutes. The trainer is sold separately by other companies.
+  3. Cardiovascular fitness: 3 days a week, 10 to 60 minutes depending on level. Walking, bike, pool, rower or a seated option.
+  4. Strength and conditioning: 2 to 3 days a week, 25 to 80 minutes depending on level. Versions for a gym, dumbbells, household items or bodyweight.
+  5. Evening sleep-health habits: every evening, about 15 minutes.
+  6. Progress monitoring: a snore score logged each morning, in about a minute.
+- Time: about 35 minutes of daily routines plus main sessions. Done in full, about 6½ to 8½ hours a week at Foundation, 8 to 9½ at Standard and 9 to 11 at Advanced.
+
+## Availability and price (as at 10 December 2026)
+
+- The app is iPhone only for now. It is in testing through Apple's TestFlight and is not yet in the App Store. An Android app is coming later.
+- The program does not run in a web browser.
+- To become a tester, email hello@breathestrong.com.au. Testing is free, and every tester gets their first two months of membership free when the app launches.
+- Membership is not open yet and no payments are being taken. Planned prices, to be confirmed before launch: US$9.99 a month, or US$79 for 12 months. Membership will be bought inside the app, through Apple on iPhone and Google Play on Android.
+- Offered in Australia and the United States.
+
+## Who made it
+
+Breathe Strong was developed by Craig, 52, a medical scientist of 27 years based in Australia, after his own snoring began to affect his sleep and his partner's. He has trained in martial arts and strength training for most of his life. He is not a sleep physician. He built the program from published research and his own training experience. His story is on the home page. The site does not publish customer testimonials.
+
+## Pages
+
+- [Home](https://breathestrong.com.au/): the program, the app, the evidence and its limits, membership, and frequently asked questions
+- [About and current limitations](https://breathestrong.com.au/about.html): who runs it, how to make contact, and what the app does not yet do
+- [Privacy Policy (draft)](https://breathestrong.com.au/privacy.html): what the app stores and where
