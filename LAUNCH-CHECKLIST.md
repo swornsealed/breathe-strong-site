@@ -4,7 +4,7 @@
 `TODO (owner)` comment in the source. Nothing here may be guessed.
 
 ## Details to supply
-- [ ] Operator: legal name, and whether an individual, sole trader or company
+- [x] Operator: Palladium Labs Pty Ltd (company), ACN and ABN shown in the footer, About and Privacy pages
 - [ ] Location: state and country, and the legal jurisdiction that applies
 - [ ] Privacy contact email (also used on `about.html` under Contact and support)
 - [ ] Support contact for the tester
