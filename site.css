@@ -1,7 +1,7 @@
 /* Breathe Strong website, in the app's colours. Navy background, chalk text, gold for actions and the lines
    that matter, steel blue for progress, copper for cautions. Sections are deliberately not built from one template:
    each has its own layout, and plain text and rules are preferred to boxes. */
-:root{color-scheme:dark;--bg:#0E1420;--card:#18202E;--deep:#0A0F18;--ink:#F2F0EC;--mut:#DDE2EA;--dim:#AEB6C2;--acc:#E9B949;--acct:#F2CC6B;--amb:#D98A55;--air:#7E9CC4;--line:#2E3A4E;--edge:#3F4C62;--t-fine:16px;--t-small:16px;--t-body:clamp(18px,2vw,20px);--t-lede:clamp(21px,2.4vw,25px);--h-xs:22px;--h-s:clamp(26px,3vw,34px);--h-l:clamp(36px,5.6vw,62px);--h-xl:clamp(50px,min(10vw,11.5vh),128px);--b:0}
+:root{color-scheme:light;--bg:#FFFFFF;--card:#F0F2F5;--deep:#F0F2F5;--ink:#1C1E21;--mut:#3A4252;--dim:#5E6673;--acc:#1A56B0;--acct:#1A56B0;--amb:#A84A12;--air:#1A56B0;--line:#DDE1E7;--edge:#C3C8D0;--blue:#1A56B0;--navy:#0E1420;--cta:#F08A3C;--ctah:#F59B55;--ctaink:#1C1E21;--t-fine:16px;--t-small:16px;--t-body:clamp(18px,2vw,20px);--t-lede:clamp(21px,2.4vw,25px);--h-xs:22px;--h-s:clamp(26px,3vw,34px);--h-l:clamp(36px,5.6vw,62px);--h-xl:clamp(50px,min(10vw,11.5vh),128px);--b:0}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg);scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:var(--t-body)/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -169,7 +169,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .parts{list-style:none;margin:clamp(24px,3vw,36px) 0 0;padding:0}
 .parts li{display:grid;grid-template-columns:clamp(48px,7vw,96px) minmax(0,1fr) minmax(0,230px);column-gap:clamp(12px,2.4vw,32px);padding:clamp(22px,2.8vw,34px) 0;border-top:1px solid var(--line);align-items:start}
 .parts li:last-child{border-bottom:1px solid var(--line)}
-.pn{font:800 var(--h-l)/.82 'Barlow Condensed',sans-serif;color:var(--edge)}
+.pn{font:800 var(--h-l)/.82 'Barlow Condensed',sans-serif;color:var(--dim)}
 .parts .core .pn{color:var(--acc)}
 .parts h4{font-size:var(--h-s);margin-bottom:10px}
 .pb p{color:var(--mut);max-width:38em}
@@ -466,3 +466,17 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 
 /* four feature cards: two by two */
 @media (min-width:861px){.appkey{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}}
+
+/* ---------- blue and white, to match the app; orange only for the button to tap ---------- */
+.btn{background:var(--cta);color:var(--ctaink)}.btn:hover{background:var(--ctah)}
+header.solid,header.static{background:rgba(255,255,255,.95)}
+.onblue,.hero,.final{background:var(--blue);color:#fff;--ink:#FFFFFF;--mut:#E3ECFA;--dim:#D5E2F8;--acc:#FFC78A;--acct:#FFC78A;--air:#CFE0FB;--line:rgba(255,255,255,.28);--edge:rgba(255,255,255,.55)}
+.hero::after{display:none}
+.hero .ring{opacity:.55}
+header:not(.solid):not(.static){--ink:#FFFFFF;--mut:#FFFFFF;--acc:#FFC78A;--acct:#FFC78A;--edge:rgba(255,255,255,.6)}
+.phone{border-color:#1C1E21}.ringbox .phone{box-shadow:0 30px 60px rgba(8,24,56,.35)}
+.moves .pic{background:#0A2A5E}
+.tester{background:var(--blue);color:#fff}
+.plat{background:var(--navy);color:#F2F0EC;--ink:#F2F0EC;--mut:#DDE2EA;--dim:#AEB6C2}
+.tester .plat .btn{background:var(--cta);color:var(--ctaink)}.tester .plat .btn:hover{background:var(--ctah)}
+.plan .rec{background:var(--blue);color:#fff}
