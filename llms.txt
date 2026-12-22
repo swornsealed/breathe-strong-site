@@ -43,9 +43,9 @@ Last updated: 22 December 2026
 
 ## Availability and price (as at 22 December 2026)
 
-- The app is iPhone only for now. It is in testing through Apple's TestFlight and is not yet in the App Store. An Android app is coming later.
+- The app is for iPhone and Android. It is in testing through Apple's TestFlight and Google Play, and is not yet on sale in either store.
 - The program does not run in a web browser.
-- To become a tester, email hello@breathestrong.com.au. Testing is free, and every tester gets their first two months of membership free when the app launches.
+- To become a tester, email hello@breathestrong.com.au and say which phone you use. Testing is free, and every tester gets their first two months of membership free when the app launches.
 - Membership is not open yet and no payments are being taken. Planned prices, to be confirmed before launch: US$9.99 a month, or US$79 for 12 months. Membership will be bought inside the app, through Apple on iPhone and Google Play on Android.
 - Offered in Australia and the United States.
 
