@@ -56,6 +56,8 @@ Breathe Strong was developed by Craig, 52, a medical scientist of 27 years based
 
 ## Pages
 
-- [Home](https://breathestrong.com.au/): the program, the app, the evidence and its limits, membership, and frequently asked questions
+- [Home](https://breathestrong.com.au/): the program, the app, how to become a tester, and frequently asked questions
+- [Evidence and safety](https://breathestrong.com.au/science.html): the research, its limits, references, and when to see a doctor
+- [Craig's story](https://breathestrong.com.au/story.html): the founder's own account. One man's experience, not a trial
 - [About, privacy and safety](https://breathestrong.com.au/about.html): who runs it, what the app does today and its limits, how data is handled, and how to make contact
 - [Privacy Policy (draft)](https://breathestrong.com.au/privacy.html): what the app stores and where, including the recorder, Apple Health, widgets and the Garmin watch link

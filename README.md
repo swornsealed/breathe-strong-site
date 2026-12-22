@@ -11,3 +11,10 @@ Static site with no build step. Served by GitHub Pages at `breathestrong.com.au`
 - `img/`: app screenshots and exercise illustrations taken from the tester app
 
 All links and asset paths are relative. Open items are tracked in `LAUNCH-CHECKLIST.md` and as `TODO (owner)` comments in the pages.
+
+## Redesign branch (website-redesign-v2)
+
+This branch holds the redesigned site: `index.html`, `science.html`, `story.html`, with `about.html` and
+`privacy.html` carried over in the new page frame. Styles are in `style.css`, behaviour in `app.js`, fonts
+(Inter, SIL Open Font License, see `fonts/OFL.txt`) in `fonts/`. The pages are edited directly as HTML.
+Nothing on this branch is live until it is merged into `main`.
