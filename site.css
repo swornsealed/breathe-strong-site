@@ -459,3 +459,7 @@ footer nav a{color:var(--mut);padding:10px 0;display:inline-block}
 .story .mychart{margin:6px 0 22px;max-width:none}
 /* the answer line is the one deliberate exception to the hero's body size */
 .hero .hook .answer{font-size:var(--t-lede);line-height:1.2}
+
+/* coach pictures: four across */
+.moves.coach{grid-template-columns:repeat(4,minmax(0,1fr))}.moves.coach .pic{border-radius:12px;overflow:hidden}.moves.coach figcaption{display:block}.moves.coach figcaption span{display:block}
+@media (max-width:900px){.moves.coach{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}.moves.coach figcaption{display:block}.moves.coach figcaption span{display:block}}
