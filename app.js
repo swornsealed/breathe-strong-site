@@ -9,12 +9,12 @@ function select(q,n){all(q).forEach((b,i)=>b.setAttribute('aria-pressed',i===n))
 all('.switch button').forEach((b,i)=>b.onclick=()=>{
  select('.switch button',i)
  const view=$('#how .diagram img')
- view.src=i?'img/airway.webp':'img/airway-open.webp'
+ view.src=i?'img/airway-narrow-v4.webp':'img/airway-open-v4.webp'
  view.alt=i?'Narrower airway with less space behind the soft palate and tongue base.':'Open airway with the tongue base and soft palate farther forward and a wider space behind them.'
  $('#airInfo').textContent=i?'As air moves through that smaller space, soft tissues can vibrate. That’s the sound of snoring.':'With more room behind your tongue, air can pass through with less vibration.'
 })
 // fetch the second illustration once the page has settled, so the switch is instant without slowing the first screen
-addEventListener('load',()=>setTimeout(()=>{new Image().src='img/airway-open.webp'},600))
+addEventListener('load',()=>setTimeout(()=>{new Image().src='img/airway-open-v4.webp'},600))
 const cues=['Close your lips and relax your jaw. Breathe through your nose.','Press your whole tongue against the roof of your mouth.','Release the pressure and let your tongue rest.']
 const play=$('#play')
 let timer
