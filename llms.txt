@@ -46,5 +46,5 @@ Garmin watch app: built and working, not yet in the Connect IQ Store. It leads t
 ## Pages
 
 - [Home](https://breathestrong.com.au/): the program, the app, the evidence and its limits, membership, and frequently asked questions
-- [About and current limitations](https://breathestrong.com.au/about.html): who runs it, how to make contact, and what the app does not yet do
+- [About, privacy and safety](https://breathestrong.com.au/about.html): who runs it, what the app does today and its limits, how data is handled, and how to make contact
 - [Privacy Policy (draft)](https://breathestrong.com.au/privacy.html): what the app stores and where
