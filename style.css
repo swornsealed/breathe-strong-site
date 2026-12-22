@@ -55,9 +55,9 @@ small{font-size:.84em;margin-top:1em;line-height:1.5}
 .switch button[aria-pressed=true],.steps button[aria-pressed=true],.blue{background:var(--blue);color:white}
 .blue:hover{color:white;background:#15378d}
 #cue,#airInfo{min-height:3em}
-.wide,#glow{opacity:0;transition:opacity .45s}
-.open .wide,.lift #glow{opacity:1}
-#flow{animation:air 2s linear infinite}
+#glow{opacity:0;transition:opacity .45s}
+.lift #glow{opacity:1}
+
 @keyframes air{to{stroke-dashoffset:-96}}
 #tongue{transform-origin:405px 513px;transform:rotate(12deg) scale(.97);transition:transform .9s;opacity:.93}
 .lift #tongue{transform:rotate(0)}
