@@ -496,3 +496,12 @@ b,strong{font-weight:600}.logo b{font-weight:inherit}.ticks{font-weight:600}.arr
 .duo .stages{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}.duo .intro{margin-top:clamp(24px,3vw,36px)}.duo+.appstatus{margin-top:34px}.shot figcaption span{display:block;line-height:1.45;margin-top:4px}.pshot{max-width:190px}
 @media (max-width:480px){.duo .stages{grid-template-columns:1fr}}
 .heroplat svg+svg{margin-left:-2px}
+/* Cliff */
+.cliff{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,72px);padding-top:clamp(28px,4vw,44px);border-top:1px solid var(--line);scroll-margin-top:90px}
+.clifftext h3{font-size:var(--h-s);margin-bottom:12px}.clifftext p{color:var(--mut)}
+.cliffrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);align-items:start}
+.cliffrow figure{margin:0;text-align:center}.cliffrow img{height:clamp(120px,13vw,170px);width:auto;margin:0 auto 10px;display:block}
+.cliffrow figcaption b{display:block;font-size:var(--t-small);line-height:1.25}.cliffrow figcaption span{display:block;color:var(--dim);font-size:var(--t-fine);line-height:1.35;margin-top:4px}
+.cliff+.appstatus{margin-top:34px}
+@media (max-width:980px){.cliff{grid-template-columns:1fr}}
+@media (max-width:620px){.cliffrow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}.cliffrow figure:last-child{grid-column:1/3}}

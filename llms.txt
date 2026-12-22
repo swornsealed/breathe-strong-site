@@ -36,6 +36,7 @@ Last updated: 22 December 2026
 - Recorder privacy: nothing is kept for the first ten minutes, the full night of audio is never saved, clips of about ten seconds stay on the phone and are not uploaded, and clips are removed after 90 days.
 - Watch and ring data: with permission the app reads sleep, heart rate, breathing and blood oxygen from Apple Health. It only reads and never writes back. It does not connect to CPAP machines.
 - Every session for all 52 weeks at the member's level, with an animated coach, timers and the member's last numbers.
+- Cliff: the app's coach character, a blue cartoon man who appears on the Home screen with a short line for the moment of the day. He never mentions missed sessions.
 - Widgets show today's plan on the iPhone lock screen and home screen.
 - A summary of the member's own records can be exported to take to a doctor.
 - Storage is the member's choice: on the phone only with no account, or in the cloud with Apple or Google sign-in. Members can back up and delete their own data in Settings.
