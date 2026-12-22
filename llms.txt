@@ -41,6 +41,8 @@ Last updated: 10 December 2026
 
 Breathe Strong was developed by Craig, 52, a medical scientist of 27 years based in Australia, after his own snoring began to affect his sleep and his partner's. He has trained in martial arts and strength training for most of his life. He is not a sleep physician. He built the program from published research and his own training experience. His story is on the home page. The site does not publish customer testimonials.
 
+Garmin watch app: built and working, not yet in the Connect IQ Store. It leads the breathing, airway and humming sessions from the wrist and ticks them off in the program. It will be released when the phone app launches.
+
 ## Pages
 
 - [Home](https://breathestrong.com.au/): the program, the app, the evidence and its limits, membership, and frequently asked questions
