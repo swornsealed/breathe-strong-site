@@ -220,3 +220,14 @@ article{font-size:18px;margin-top:28px}.by{gap:12px}.portrait{width:60px;height:
 #tongue{fill:none;transform:rotate(8deg) scale(.975);transition:transform 1.1s cubic-bezier(.4,0,.2,1),opacity .8s ease .15s}
 .lift #tongue{transform:rotate(0) scale(1);opacity:0}
 #press #shadow{opacity:.9}#press.lift #shadow{opacity:0}
+/* --- "not to scale" note under the two illustrations, and the hero line for men already using a snoring aid --- */
+#how .diagram,#press .diagram{mask-image:none}
+#how .diagram .base{mask-image:linear-gradient(90deg,transparent,black 15%)}
+#press .diagram :is(.base,svg){mask-image:linear-gradient(270deg,transparent,black 12%)}
+.diagram svg{inset:0 0 auto 0}
+.scale{margin:.5em 0 0;text-align:center;font-size:.8em;color:#52607a}
+.alongside{margin-top:1.1em;max-width:34em;font-size:.86em!important;line-height:1.5;color:#33415c;border-left:3px solid #064ad9;padding-left:.9em}
+.alongside b{display:inline;color:var(--ink)}
+@media(max-width:800px){#how .diagram,#press .diagram{mask-image:none;max-height:none}
+#how .diagram .base,#press .diagram :is(.base,svg){mask-image:linear-gradient(0deg,transparent,black 9%,black 96%,transparent)}
+.scale{margin-top:.2em}.alongside{margin-bottom:.6em}}
