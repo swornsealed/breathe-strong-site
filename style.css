@@ -243,4 +243,4 @@ article{font-size:18px;margin-top:28px}.by{gap:12px}.portrait{width:60px;height:
 @media(max-width:800px){#story .copy p{font-size:17px}#story .ask{font-size:19px}#story .close{font-size:18.5px}#story h2.lead{font-size:clamp(26px,7.2vw,34px)}}
 #evidence .who{margin-top:.5em}#evidence .who strong{margin-top:0}
 /* the "being tired" section fills the screen like its neighbours on wide screens */
-@media(min-width:801px){.hero,.hero+.split.reverse{min-height:min(calc(100vh - 78px),1400px);min-height:min(calc(100svh - 78px),1400px)}}
+@media(min-width:801px){main>.split{min-height:min(calc(100vh - 78px),1400px);min-height:min(calc(100svh - 78px),1400px)}}
