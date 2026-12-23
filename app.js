@@ -32,7 +32,7 @@ function run(i){
 play.onclick=()=>{if(timer){stop();pose(0)}else run(0)}
 all('.steps button').forEach((b,i)=>b.onclick=()=>{stop();pose(i)})
 pose(1)
-const screens=['sleep','train','evening']
+const screens=['sleep','train','evening2']
 all('.times button').forEach((b,i)=>b.onclick=()=>{
  select('.times button',i)
  const shot=$('#day .screen')
