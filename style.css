@@ -103,7 +103,7 @@ summary::-webkit-details-marker{display:none}
 summary:after{content:'+';font-size:1.4em;color:var(--blue)}
 details[open] summary{color:var(--blue)}
 details[open] summary:after{content:'−'}
-.end h2{font-size:clamp(34px,4.3vw,80px)}.end .copy p{max-width:30em}
+.end .copy p{max-width:30em}
 .end>.photo{width:56%;left:44%;object-position:center 35%;mask-image:linear-gradient(90deg,transparent,#000 24%)}
 .end .copy{padding-block:7vw}
 footer{padding:2em 4%;justify-content:space-between;gap:2em}
@@ -244,3 +244,13 @@ article{font-size:18px;margin-top:28px}.by{gap:12px}.portrait{width:60px;height:
 #evidence .who{margin-top:.5em}#evidence .who strong{margin-top:0}
 /* the "being tired" section fills the screen like its neighbours on wide screens */
 @media(min-width:801px){main>.split{min-height:min(calc(100vh - 78px),1400px);min-height:min(calc(100svh - 78px),1400px)}}
+/* One type scale. Sizes are set from the page's base size (rem) so they no longer multiply inside each other. */
+html{font-size:clamp(17px,1.42vw,24px)}
+.hero p,#story .ask,#story .close{font-size:1.09rem}
+.actions{font-size:1rem}
+.night .copy,.times button,.switch button,.steps button,.stages button,#weekInfo,.level,.refs,.doc .toc{font-size:.92rem}
+.times b,.level b,.night small b,.by b,.doc h4{font-size:1.13rem}
+small,.tag,.scale,.stages small,.doc .tbc{font-size:.84rem}
+.alongside{font-size:.84rem!important}.alongside b{font-size:1em}
+footer small{font-size:.84em}
+@media(max-width:800px){.hero p,.night .copy,article{font-size:1rem}#story .copy p{font-size:1rem}#story .ask,#story .close{font-size:1.09rem}.tag{font-size:.76rem}.actions{font-size:clamp(14px,3.8vw,18px)}.steps button,.switch button{font-size:clamp(14px,3.6vw,17px)}.by small{font-size:.84rem}}
