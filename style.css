@@ -241,3 +241,4 @@ article{font-size:18px;margin-top:28px}.by{gap:12px}.portrait{width:60px;height:
 #story .close{color:#fff;font-size:1.1em;line-height:1.6;margin-top:1.6em}
 #story small{margin-top:2.2em}
 @media(max-width:800px){#story .copy p{font-size:17px}#story .ask{font-size:19px}#story .close{font-size:18.5px}#story h2.lead{font-size:clamp(26px,7.2vw,34px)}}
+#evidence .who{margin-top:.5em}#evidence .who strong{margin-top:0}
