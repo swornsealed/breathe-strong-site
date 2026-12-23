@@ -232,3 +232,4 @@ article{font-size:18px;margin-top:28px}.by{gap:12px}.portrait{width:60px;height:
 #how .diagram .base,#press .diagram :is(.base,svg){mask-image:linear-gradient(0deg,transparent,black 9%,black 96%,transparent)}
 .scale{margin-top:.2em}.alongside{margin-bottom:.6em}}
 .alongside u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;color:var(--ink);font-weight:700}
+.level .bars{flex:none;width:2.1em;height:auto;display:block}
