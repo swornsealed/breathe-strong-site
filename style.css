@@ -233,3 +233,11 @@ article{font-size:18px;margin-top:28px}.by{gap:12px}.portrait{width:60px;height:
 .scale{margin-top:.2em}.alongside{margin-bottom:.6em}}
 .alongside u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;color:var(--ink);font-weight:700}
 .level .bars{flex:none;width:2.1em;height:auto;display:block}
+/* --- founder story on the home page: editorial rhythm, no boxes --- */
+#story .copy{max-width:none}
+#story .copy p{color:#d5e0f4;line-height:1.7;margin-top:1.35em;max-width:33em}
+#story h2.lead{font-size:clamp(27px,2.75vw,42px);line-height:1.22;letter-spacing:-.03em;max-width:17em;text-wrap:balance}
+#story .ask{font-style:italic;color:#a2e7ff;font-size:1.14em;line-height:1.55;margin-top:1.5em}
+#story .close{color:#fff;font-size:1.1em;line-height:1.6;margin-top:1.6em}
+#story small{margin-top:2.2em}
+@media(max-width:800px){#story .copy p{font-size:17px}#story .ask{font-size:19px}#story .close{font-size:18.5px}#story h2.lead{font-size:clamp(26px,7.2vw,34px)}}
