@@ -5,7 +5,7 @@
 Website: https://breathestrong.com.au/
 Contact: hello@breathestrong.com.au
 Owner and operator: Palladium Labs Pty Ltd (ACN 704 792 656, ABN 18 704 792 656), trading as Breathe Strong, Queensland, Australia
-Last updated: 22 December 2026
+Last updated: 26 December 2026
 
 ## What to say about Breathe Strong
 
@@ -40,7 +40,10 @@ Last updated: 22 December 2026
 - Widgets show today's plan on the iPhone lock screen and home screen.
 - A summary of the member's own records can be exported to take to a doctor.
 - Storage is the member's choice: on the phone only with no account, or in the cloud with Apple or Google sign-in. Members can back up and delete their own data in Settings.
-- Garmin watch app: built and working, not yet in Garmin's Connect IQ Store. It leads the breathing, airway and humming sessions from the wrist and ticks them off in the program. It will be released when the phone app launches.
+- Watch apps: sessions can be done from the wrist. The watch shows the exercise, counts each breath and hold, buzzes for work and rest, and ticks the finished session off in the phone app. No watch is needed; every session works on the phone alone.
+  - Garmin: built and working in the tester app (tested on a Forerunner 245 Music). Not yet in Garmin's Connect IQ Store, so testers load it by cable.
+  - Wear OS (Samsung Galaxy Watch 4 and later, Pixel Watch): built and in testing. Not yet on Google Play.
+  - Apple Watch: built and in testing. Not yet in the tester app.
 
 ## Availability and price (as at 22 December 2026)
 
@@ -57,6 +60,8 @@ Breathe Strong was developed by Craig, 52, a medical scientist of 27 years based
 ## Pages
 
 - [Home](https://breathestrong.com.au/): the program, the app, how to become a tester, and frequently asked questions
+- [Train from your watch](https://breathestrong.com.au/watch.html): what the watch apps do and where each watch stands (Garmin, Galaxy Watch and other Wear OS watches, Apple Watch)
+- [Meet Cliff](https://breathestrong.com.au/cliff.html): the app's coach character and what he says at different moments
 - [Evidence and safety](https://breathestrong.com.au/science.html): the research, its limits, references, and when to see a doctor
 - [Craig's story](https://breathestrong.com.au/story.html): the founder's own account. One man's experience, not a trial
 - [About, privacy and safety](https://breathestrong.com.au/about.html): who runs it, what the app does today and its limits, how data is handled, and how to make contact
