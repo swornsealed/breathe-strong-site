@@ -38,7 +38,7 @@ all('.times button').forEach((b,i)=>b.onclick=()=>{
  const shot=$('#day .screen')
  shot.src='img/app2-'+screens[i]+'.webp'
  $('#day').classList.toggle('wrist',i===2)
- shot.alt=['Overnight snore score','Airway routine exercise with a timer','Airway routine on the phone, with an Apple Watch showing Cliff on the breathing screen and a round watch counting down a hold','Daily training list','Evening wind-down checklist','Snore score trend since the start'][i]+' with example data'
+ shot.alt=['Overnight snore score','Airway routine exercise with a timer','Airway routine on the phone, with an Apple Watch showing Cliff on the breathing screen','Daily training list','Evening wind-down checklist','Snore score trend since the start'][i]+' with example data'
 })
 $('.times button').click()
 const slider=$('#slider')
