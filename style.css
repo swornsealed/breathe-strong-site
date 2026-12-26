@@ -258,5 +258,5 @@ footer small{font-size:.84em}
 /* A day in the app: the watch that appears beside the phone on the "On your watch" step */
 #day .watch{position:absolute;left:29%;bottom:4%;width:27%;opacity:0;transform:scale(.92);transition:opacity .25s,transform .25s;pointer-events:none;z-index:3;filter:drop-shadow(0 16px 22px #00194147)}
 #day .watch img{display:block;width:100%;height:auto}
-#day.wrist .watch{opacity:1;transform:rotate(12deg);pointer-events:auto}
+#day.wrist .watch{opacity:1;transform:none;pointer-events:auto}
 @media(max-width:800px){#day .watch{left:33%;bottom:auto;top:34%;width:min(26%,170px)}}
