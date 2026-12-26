@@ -260,3 +260,6 @@ footer small{font-size:.84em}
 #day .watch img{display:block;width:100%;height:auto}
 #day.wrist .watch{opacity:1;transform:none;pointer-events:auto}
 @media(max-width:800px){#day .watch{left:31%;bottom:auto;top:40%;width:min(36%,230px)}}
+/* eight menu links: keep them on one line on smaller laptops */
+nav a,header .outline{white-space:nowrap}
+@media(min-width:1081px) and (max-width:1380px){nav{gap:1.25vw;font-size:.86em}header .outline{font-size:.86em}}
