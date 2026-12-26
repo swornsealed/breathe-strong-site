@@ -254,3 +254,9 @@ small,.tag,.scale,.stages small,.doc .tbc{font-size:.84rem}
 .alongside{font-size:.84rem!important}.alongside b{font-size:1em}
 footer small{font-size:.84em}
 @media(max-width:800px){.hero p,.night .copy,article{font-size:1rem}#story .copy p{font-size:1rem}#story .ask,#story .close{font-size:1.09rem}.tag{font-size:.76rem}.actions{font-size:clamp(14px,3.8vw,18px)}.steps button,.switch button{font-size:clamp(14px,3.6vw,17px)}.by small{font-size:.84rem}}
+
+/* A day in the app: the watch that appears beside the phone on the "On your watch" step */
+#day .watch{position:absolute;left:27%;bottom:1%;width:34%;opacity:0;transform:scale(.92);transition:opacity .25s,transform .25s;pointer-events:none;z-index:3;filter:drop-shadow(0 16px 22px #00194147)}
+#day .watch img{display:block;width:100%;height:auto}
+#day.wrist .watch{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:800px){#day .watch{left:31%;bottom:auto;top:40%;width:min(36%,230px)}}
