@@ -256,9 +256,13 @@ footer small{font-size:.84em}
 @media(max-width:800px){.hero p,.night .copy,article{font-size:1rem}#story .copy p{font-size:1rem}#story .ask,#story .close{font-size:1.09rem}.tag{font-size:.76rem}.actions{font-size:clamp(14px,3.8vw,18px)}.steps button,.switch button{font-size:clamp(14px,3.6vw,17px)}.by small{font-size:.84rem}}
 
 /* A day in the app: the watch that appears beside the phone on the "On your watch" step */
-#day .watch{position:absolute;left:24%;bottom:10%;width:25%;padding:clamp(4px,.5vw,9px);border-radius:27%/23%;background:#17181c;box-shadow:0 0 0 2px #888,0 18px 35px #00194140;opacity:0;transform:scale(.9);transition:opacity .25s,transform .25s;pointer-events:none;z-index:3}
+#day .watch{position:absolute;left:26%;bottom:13%;width:21%;padding:clamp(4px,.5vw,9px);border-radius:27%/23%;background:#17181c;box-shadow:0 0 0 2px #888,0 18px 35px #00194140;opacity:0;transform:scale(.9);transition:opacity .25s,transform .25s;pointer-events:none;z-index:3}
 #day .watch img{display:block;width:100%;height:auto;border-radius:22%/19%}
-#day.wrist .watch{opacity:1;transform:perspective(700px) rotateY(-20deg) rotate(-7deg);pointer-events:auto}
-#day .watch.round{left:52%;bottom:5%;width:21%;border-radius:50%}#day .watch.round img{border-radius:50%}
-#day.wrist .watch.round{transform:none}
-@media(max-width:800px){#day .watch{left:calc(5% + min(31%,195px) - 5%);bottom:auto;top:44%;width:min(30%,190px)}#day .watch.round{left:60%;top:60%;width:min(25%,160px)}}
+#day.wrist .watch{opacity:1;transform:perspective(900px) rotateY(-30deg) rotateX(10deg);pointer-events:auto}
+#day .watch{transform-style:preserve-3d}
+#day .watch:before,#day .watch:after{content:"";position:absolute;left:14%;width:72%;height:62%;background:linear-gradient(90deg,#141a26,#2b3548 30%,#232c3d 70%,#10151f);box-shadow:0 10px 22px #00194133}
+#day .watch:before{bottom:97%;border-radius:18% 18% 0 0/10% 10% 0 0;transform-origin:50% 100%;transform:translateZ(-1px) rotateX(38deg)}
+#day .watch:after{top:97%;border-radius:0 0 18% 18%/0 0 10% 10%;transform-origin:50% 0;transform:translateZ(-1px) rotateX(-38deg)}
+#day .watch.round{left:54%;bottom:11%;width:19%;border-radius:50%}#day .watch.round img{border-radius:50%}
+#day.wrist .watch.round{transform:perspective(900px) rotateY(24deg) rotateX(10deg)}#day .watch.round:before,#day .watch.round:after{left:20%;width:60%;height:70%}
+@media(max-width:800px){#day .watch{left:calc(5% + min(31%,195px) - 5%);bottom:auto;top:44%;width:min(19%,130px)}#day .watch.round{left:69%;top:50%;bottom:auto;width:min(18%,120px)}#day .watch:before,#day .watch:after{height:42%}#day .watch.round:before,#day .watch.round:after{height:46%}}
