@@ -62,6 +62,8 @@ Breathe Strong was developed by Craig, 52, a medical scientist of 27 years based
 - [Home](https://breathestrong.com.au/): the program, the app, how to become a tester, and frequently asked questions
 - [Train from your watch](https://breathestrong.com.au/watch.html): what the watch apps do and where each watch stands (Garmin, Galaxy Watch and other Wear OS watches, Apple Watch)
 - [Meet Cliff](https://breathestrong.com.au/cliff.html): the app's coach character and what he says at different moments
+- [Journal](https://breathestrong.com.au/journal.html): a weekly entry on snoring, sleep and training
+- [How to stop snoring: what works and what doesn't](https://breathestrong.com.au/how-to-stop-snoring.html): a plain guide with the evidence, its limits, and when to see a doctor
 - [Evidence and safety](https://breathestrong.com.au/science.html): the research, its limits, references, and when to see a doctor
 - [Craig's story](https://breathestrong.com.au/story.html): the founder's own account. One man's experience, not a trial
 - [About, privacy and safety](https://breathestrong.com.au/about.html): who runs it, what the app does today and its limits, how data is handled, and how to make contact
