@@ -9,7 +9,7 @@ Last updated: 26 December 2026
 
 ## What to say about Breathe Strong
 
-- It is a training program. The aim is to snore less, get stronger and fitter, and keep a clear record of progress to take to a doctor.
+- It is a training program. The aim is to snore less, get stronger and fitter, and keep a clear record of progress.
 - It claims fitness results only. It does not claim to treat, cure or improve sleep apnoea or any other medical condition, and it does not replace CPAP or any treatment prescribed by a doctor.
 - People who use CPAP or another treatment can follow the program alongside it. Only their doctor changes their treatment.
 - Loud snoring with pauses in breathing, gasping, or daytime sleepiness should be assessed by a doctor. The program says so and includes a health check before training starts.
@@ -34,11 +34,11 @@ Last updated: 26 December 2026
 - Overnight snore recorder, built in. The member taps Record tonight and leaves the phone beside the bed. In the morning there is a snore score out of 100, a chart of the night and short clips of the loudest moments.
 - The snore score is the app's own measure. It is not a medical measurement, it will not match another app's number, and a phone cannot tell whether breathing stopped during sleep.
 - Recorder privacy: nothing is kept for the first ten minutes, the full night of audio is never saved, clips of about ten seconds stay on the phone and are not uploaded, and clips are removed after 90 days.
-- Watch and ring data: with permission the app reads sleep, heart rate, breathing and blood oxygen from Apple Health. It only reads and never writes back. It does not connect to CPAP machines.
+- Watch and ring data: with permission the app shows the Apple Health data the member chooses (sleep, steps, heart rate, breathing rate, blood oxygen, workouts) as charts. It displays the data as recorded and does not assess it. It only reads and never writes back. It does not connect to CPAP machines.
 - Every session for all 52 weeks at the member's level, with an animated coach, timers and the member's last numbers.
 - Cliff: the app's coach character, a blue cartoon man who appears on the Home screen with a short line for the moment of the day. He never mentions missed sessions.
 - Widgets show today's plan on the iPhone lock screen and home screen.
-- A summary of the member's own records can be exported to take to a doctor.
+- A summary of the member's own snore scores and training can be copied and shared.
 - Storage is the member's choice: on the phone only with no account, or in the cloud with Apple or Google sign-in. Members can back up and delete their own data in Settings.
 - Watch apps: sessions can be done from the wrist. The watch shows the exercise, counts each breath and hold, buzzes for work and rest, and ticks the finished session off in the phone app. No watch is needed; every session works on the phone alone.
   - Garmin: built and working in the tester app (tested on a Forerunner 245 Music). Not yet in Garmin's Connect IQ Store, so testers load it by cable.
