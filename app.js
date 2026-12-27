@@ -32,12 +32,13 @@ function run(i){
 play.onclick=()=>{if(timer){stop();pose(0)}else run(0)}
 all('.steps button').forEach((b,i)=>b.onclick=()=>{stop();pose(i)})
 pose(1)
-const screens=['morning','airway','train','bedcheck','progress']
+const screens=['morning','airway','airway','train','bedcheck','progress']
 all('.times button').forEach((b,i)=>b.onclick=()=>{
  select('.times button',i)
  const shot=$('#day .screen')
  shot.src='img/app3-'+screens[i]+'.webp'
- shot.alt=['Last night’s snore score and sleep data','Airway routine exercise with a timer','Daily training list','Before-bed check','Snore score trend since the start'][i]+' with example data'
+ $('#day').classList.toggle('wrist',i===2)
+ shot.alt=['Last night’s snore score and sleep data','Airway routine exercise with a timer','Airway routine on the phone, with an Apple Watch showing Cliff on the breathing screen','Daily training list','Before-bed check','Snore score trend since the start'][i]+' with example data'
 })
 $('.times button').click()
 const slider=$('#slider')

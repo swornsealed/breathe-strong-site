@@ -5,11 +5,11 @@
 Website: https://breathestrong.com.au/
 Contact: hello@breathestrong.com.au
 Owner and operator: Palladium Labs Pty Ltd (ACN 704 792 656, ABN 18 704 792 656), trading as Breathe Strong, Queensland, Australia
-Last updated: 22 December 2026
+Last updated: 26 December 2026
 
 ## What to say about Breathe Strong
 
-- It is a training program. The aim is to snore less, get stronger and fitter, and keep a clear record of progress to take to a doctor.
+- It is a training program. The aim is to snore less, get stronger and fitter, and keep a clear record of progress.
 - It claims fitness results only. It does not claim to treat, cure or improve sleep apnoea or any other medical condition, and it does not replace CPAP or any treatment prescribed by a doctor.
 - People who use CPAP or another treatment can follow the program alongside it. Only their doctor changes their treatment.
 - Loud snoring with pauses in breathing, gasping, or daytime sleepiness should be assessed by a doctor. The program says so and includes a health check before training starts.
@@ -34,14 +34,17 @@ Last updated: 22 December 2026
 - Overnight snore recorder, built in. The member taps Record tonight and leaves the phone beside the bed. In the morning there is a snore score out of 100, a chart of the night and short clips of the loudest moments.
 - The snore score is the app's own measure. It is not a medical measurement, it will not match another app's number, and a phone cannot tell whether breathing stopped during sleep.
 - Recorder privacy: nothing is kept for the first ten minutes, the full night of audio is never saved, clips of about ten seconds stay on the phone and are not uploaded, and clips are removed after 90 days.
-- Watch and ring data: with permission the app reads the data the member chooses (sleep, steps, heart rate, breathing rate, blood oxygen and workouts) from Apple Health on iPhone or Health Connect on Android, and shows it as recorded without assessing it. It only reads and never writes back. It does not connect to CPAP machines.
+- Watch and ring data: with permission the app shows the Apple Health data the member chooses (sleep, steps, heart rate, breathing rate, blood oxygen, workouts) as charts. It displays the data as recorded and does not assess it. It only reads and never writes back. It does not connect to CPAP machines.
 - Every session for all 52 weeks at the member's level, with an animated coach, timers and the member's last numbers.
 - Cliff: the app's coach character, a blue cartoon man who appears on the Home screen with a short line for the moment of the day. He never mentions missed sessions.
 - Widgets show today's plan on the iPhone lock screen and home screen.
 - A before-bed check (alcohol, a late meal, feeling unwell and similar) can be answered before recording, and the app compares the member's own nights against it.
-- A plain progress page can be shared with a doctor. The app says when to see one.
+- A summary of the member's own snore scores and training can be copied and shared.
 - Storage is the member's choice: on the phone only with no account, or in the cloud with Apple or Google sign-in. Members can back up and delete their own data in Settings.
-- Garmin watch app: built and working, not yet in Garmin's Connect IQ Store. It leads the breathing, airway and humming sessions from the wrist and ticks them off in the program. It will be released when the phone app launches. Apple Watch and Wear OS (Galaxy Watch, Pixel Watch) versions are in development and not yet available.
+- Watch apps: sessions can be done from the wrist. The watch shows the exercise, counts each breath and hold, buzzes for work and rest, and ticks the finished session off in the phone app. No watch is needed; every session works on the phone alone.
+  - Garmin: built and working in the tester app (tested on a Forerunner 245 Music). Not yet in Garmin's Connect IQ Store, so testers load it by cable.
+  - Wear OS (Samsung Galaxy Watch 4 and later, Pixel Watch): built and in testing. Not yet on Google Play.
+  - Apple Watch: built and in testing. Not yet in the tester app.
 
 ## Availability and price (as at 22 December 2026)
 
@@ -58,6 +61,10 @@ Breathe Strong was developed by Craig, 52, a medical scientist of 27 years based
 ## Pages
 
 - [Home](https://breathestrong.com.au/): the program, the app, how to become a tester, and frequently asked questions
+- [Train from your watch](https://breathestrong.com.au/watch.html): what the watch apps do and where each watch stands (Garmin, Galaxy Watch and other Wear OS watches, Apple Watch)
+- [Meet Cliff](https://breathestrong.com.au/cliff.html): the app's coach character and what he says at different moments
+- [Journal](https://breathestrong.com.au/journal.html): a weekly entry on snoring, sleep and training
+- [How to stop snoring: what works and what doesn't](https://breathestrong.com.au/how-to-stop-snoring.html): a plain guide with the evidence, its limits, and when to see a doctor
 - [Evidence and safety](https://breathestrong.com.au/science.html): the research, its limits, references, and when to see a doctor
 - [Craig's story](https://breathestrong.com.au/story.html): the founder's own account. One man's experience, not a trial
 - [About, privacy and safety](https://breathestrong.com.au/about.html): who runs it, what the app does today and its limits, how data is handled, and how to make contact
