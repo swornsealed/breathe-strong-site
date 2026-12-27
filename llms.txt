@@ -23,7 +23,7 @@ Last updated: 22 December 2026
 - Six parts:
   1. Tongue and throat training: every day, about 13 minutes. The core of the program. An animated coach shows each move, and a 2-minute start is offered on a busy day.
   2. Respiratory muscle training with a handheld breathing trainer: every day, about 8 minutes. The trainer is sold separately by other companies. Until a member has one, the app gives a straw-breathing session in its place.
-  3. Cardiovascular fitness: 3 days a week, 10 to 60 minutes depending on level. Walking, bike, pool, rower or a seated option.
+  3. Cardiovascular fitness: 3 days a week, 10 to 60 minutes depending on level. Walking, bike, pool, rower or a low-impact option.
   4. Strength and conditioning: 2 to 3 days a week, 25 to 80 minutes depending on level. Versions for a gym, dumbbells, household items or bodyweight.
   5. Evening sleep-health habits: every evening, about 15 minutes.
   6. Progress monitoring: a snore score each morning, from the app's own overnight recorder or typed in from another snore-recording app, in about a minute.
@@ -34,13 +34,14 @@ Last updated: 22 December 2026
 - Overnight snore recorder, built in. The member taps Record tonight and leaves the phone beside the bed. In the morning there is a snore score out of 100, a chart of the night and short clips of the loudest moments.
 - The snore score is the app's own measure. It is not a medical measurement, it will not match another app's number, and a phone cannot tell whether breathing stopped during sleep.
 - Recorder privacy: nothing is kept for the first ten minutes, the full night of audio is never saved, clips of about ten seconds stay on the phone and are not uploaded, and clips are removed after 90 days.
-- Watch and ring data: with permission the app reads sleep, heart rate, breathing and blood oxygen from Apple Health. It only reads and never writes back. It does not connect to CPAP machines.
+- Watch and ring data: with permission the app reads the data the member chooses (sleep, steps, heart rate, breathing rate, blood oxygen and workouts) from Apple Health on iPhone or Health Connect on Android, and shows it as recorded without assessing it. It only reads and never writes back. It does not connect to CPAP machines.
 - Every session for all 52 weeks at the member's level, with an animated coach, timers and the member's last numbers.
 - Cliff: the app's coach character, a blue cartoon man who appears on the Home screen with a short line for the moment of the day. He never mentions missed sessions.
 - Widgets show today's plan on the iPhone lock screen and home screen.
-- A summary of the member's own records can be exported to take to a doctor.
+- A before-bed check (alcohol, a late meal, feeling unwell and similar) can be answered before recording, and the app compares the member's own nights against it.
+- A plain progress page can be shared with a doctor. The app says when to see one.
 - Storage is the member's choice: on the phone only with no account, or in the cloud with Apple or Google sign-in. Members can back up and delete their own data in Settings.
-- Garmin watch app: built and working, not yet in Garmin's Connect IQ Store. It leads the breathing, airway and humming sessions from the wrist and ticks them off in the program. It will be released when the phone app launches.
+- Garmin watch app: built and working, not yet in Garmin's Connect IQ Store. It leads the breathing, airway and humming sessions from the wrist and ticks them off in the program. It will be released when the phone app launches. Apple Watch and Wear OS (Galaxy Watch, Pixel Watch) versions are in development and not yet available.
 
 ## Availability and price (as at 22 December 2026)
 

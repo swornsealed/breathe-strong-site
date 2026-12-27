@@ -18,7 +18,7 @@
 <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261223l">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary for AI assistants">
-<script src="app.js?v=20261227a" defer></script>
+<script src="app.js?v=20261227b" defer></script>
 <meta name="robots" content="noindex">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
@@ -73,7 +73,9 @@
       <li>Readings from a watch or ring, typed in by you or read from your phone’s health app if you connect it.</li>
       <li>Your training score and rank, which are calculated from your completed days and your snore scores.</li>
       <li>Body measurements and fitness progress.</li>
-      <li>Health-related check answers, appointments and questions.</li>
+      <li>Health-related check answers and questions.</li>
+      <li>Before-bed check answers, if you fill it in before recording a night: for example alcohol that evening, a late meal, feeling unwell, a sedating tablet or a late night. They are kept with that night.</li>
+      <li>Appointments and treatment steps saved in earlier versions of the app. They stay in your records but are no longer shown.</li>
     </ul>
     <h3>Exercise and program information</h3>
     <ul>
@@ -124,11 +126,11 @@
     <h3>Health data from Apple Health and Health Connect (phone app)</h3>
     <p>If you choose to connect it, the Breathe Strong phone app reads information from Apple Health on iPhone or Health Connect on Android. This is optional and is off until you turn it on.</p>
     <ul>
-      <li><b>What is read:</b> sleep times and sleep stages, overnight blood oxygen, breathing rate, heart rate and heart rate variability, breathing disturbances where your watch reports them, steps, active energy, exercise minutes, workouts and weight.</li>
-      <li><b>How it is used:</b> to show these numbers beside your snore score and training, and to include them in your progress screens and your Doctor visit summary. Watch readings are estimates and are not a medical test.</li>
+      <li><b>What is read:</b> you choose what the app may read: sleep, steps, heart rate, breathing rate, blood oxygen and workouts. The app asks for only what you pick. Depending on your choices it reads sleep times and sleep stages, overnight blood oxygen, breathing rate, heart rate and resting heart rate, steps, active energy, exercise minutes and workouts. It does not read breathing disturbances, heart rate variability or weight.</li>
+      <li><b>How it is used:</b> to show these numbers as charts beside your snore score and training. The app shows them as recorded. It does not assess them or raise alerts. Watch readings are estimates and are not a medical test.</li>
       <li><b>What is stored:</b> the app turns the readings into one summary for each night and each day. Only those summaries are kept, not the raw readings. They are stored with your other Breathe Strong records: on your phone, and in your account if you have signed in.</li>
       <li><b>What we do not do:</b> Breathe Strong only reads this information. It never writes to Apple Health or Health Connect. We do not use health data for advertising, and we do not sell it or share it with data brokers.</li>
-      <li><b>Turning it off:</b> choose “Stop using Apple Health” (or Health Connect) in Settings. This removes every synced number from Breathe Strong and leaves any you typed in yourself. You can also withdraw permission in your phone’s settings.</li>
+      <li><b>Turning it off:</b> choose “Stop using Apple Health” (or Health Connect) in Settings. This removes every synced number from Breathe Strong. Numbers you typed in by hand in earlier versions stay in your records. You can also withdraw permission in your phone’s settings.</li>
     </ul>
 
     <h2 id="p3">3. How your information is stored</h2>
@@ -252,7 +254,7 @@
     <ul>
       <li>Summaries from Apple Health are kept for about a year while syncing is on. They are deleted with the rest of your data when you delete your account.</li>
       <li>Older summaries are cleared each time new ones arrive. If you stop syncing, the summaries you already have remain until you delete your account, reset your data or choose “Stop using Apple Health”.</li>
-      <li>Three figures from each night (resting heart rate, breathing rate and blood oxygen) are also copied into that night’s log entry. Those stay with your logs and are not on the one-year rule.</li>
+      <li>Synced readings are not copied into your nightly log entries. Figures that earlier versions copied or that you typed into a night’s log stay with your logs and are not on the one-year rule.</li>
       <li>They are kept with your logs: in the cloud database if you have signed in, and on your phone if you use phone-only storage.</li>
     </ul>
     <h3>Record of your acceptance</h3>
