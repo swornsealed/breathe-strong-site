@@ -70,7 +70,7 @@ const slides = [
   ],
   [
     "app4-airway",
-    "Your 13-minute routine",
+    "Your 14-minute routine",
     "Follow the exercises on screen. The timer tells you when to press, hold and relax.",
   ],
   [
