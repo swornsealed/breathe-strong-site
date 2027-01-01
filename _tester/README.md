@@ -49,17 +49,60 @@ npx wrangler@4 deploy
 
 Verify both hostnames with an authorised synthetic application, using a matching Origin and JSON Content-Type. Expect HTTP 200 and accepted true. Test the real homepage after release. Confirm the synthetic row exists once after a retry, then remove only the test row by its verified ID. Check GET returns 405 and invalid consent returns 400. Do not log applicant details or put them in tickets or screenshots.
 
+## Current Cloudflare state (1 January 2027)
+
+Set up through the Cloudflare API rather than Wrangler, with the same settings as wrangler.example.json.
+
+- D1 database `breathe-strong-testers`, Oceania region, table `applications` from schema.sql.
+- Worker `breathe-strong-testers` running worker.mjs, with the DB and LIMITER bindings. Its workers.dev address and preview addresses are off.
+- Routes `breathestrong.com.au/api/testers` and `www.breathestrong.com.au/api/testers`. No other route exists on the zone.
+- Verified with synthetic applications on both hostnames and through the form in a browser. The synthetic rows were then removed, so the table started empty.
+
+To change the Worker later, upload worker.mjs again with the same two bindings, or use Wrangler with a filled-in wrangler.json.
+
 ## Managing applications
 
-In the private Cloudflare D1 console, review applications with this query.
+Cloudflare dashboard > Storage & Databases > D1 SQL Database > breathe-strong-testers > Console. Only people with access to the Cloudflare account can open it.
+
+Review applications, newest first:
 
 ```sql
-SELECT id, consent_at, first_name, email, platform, phone_model,
-       watch, watch_model, watch_interest
+SELECT id, consent_at, status, first_name, email, platform, phone_model,
+       watch, watch_model, watch_interest, invited_at, notes
 FROM applications ORDER BY id DESC;
 ```
 
-Send iPhone invitations via TestFlight and Android invitations via Google Play. A watch selection expresses interest only. Repeated requests for the same email and phone platform retain the original details. Handle corrections and removal requests privately after confirming identity. Limit access and agree a retention schedule with the owner. The route limit is approximate, per Cloudflare location, and shared by the form. Monitor 429s before broad campaigns.
+Times are UTC. `status` starts as `new`. Suggested values: `new`, `invited`, `declined`, `removed`.
+
+People still waiting for an invitation, by phone:
+
+```sql
+SELECT id, first_name, email, phone_model, watch, watch_model, watch_interest
+FROM applications WHERE status = 'new' AND platform = 'iPhone' ORDER BY id;
+```
+
+Watch testers:
+
+```sql
+SELECT id, first_name, email, platform, watch, watch_model
+FROM applications WHERE watch_interest IN ('Yes', 'Maybe') ORDER BY watch, id;
+```
+
+Mark someone as invited, or add a note (replace 12 with the id):
+
+```sql
+UPDATE applications SET status = 'invited', invited_at = CURRENT_TIMESTAMP WHERE id = 12;
+UPDATE applications SET notes = 'Asked for Garmin build' WHERE id = 12;
+```
+
+Correct or remove an application after confirming who is asking:
+
+```sql
+UPDATE applications SET email = 'new@example.com' WHERE id = 12;
+DELETE FROM applications WHERE id = 12;
+```
+
+Send iPhone invitations via TestFlight and Android invitations via Google Play. A database row is a request, not an invitation. A watch selection expresses interest only. Repeated requests for the same email and phone platform retain the original details. Limit access and agree a retention schedule with the owner. The route limit is approximate, per Cloudflare location, and shared by the form. Monitor 429s before broad campaigns.
 
 ## Rollback
 

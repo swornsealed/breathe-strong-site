@@ -863,3 +863,16 @@ form button:disabled {
     row-gap: 10px;
   }
 }
+@media (min-width: 781px) {
+  .end {
+    background-position:
+      0 0,
+      center 16%;
+    min-height: min(640px, 70vh);
+    display: flex;
+    align-items: center;
+  }
+  .end div {
+    width: 100%;
+  }
+}

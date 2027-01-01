@@ -123,10 +123,11 @@ let missed = false,
 $("#react").onclick = () => {
   missed = !missed;
   $(".cliff img").src = "img/cliff-" + (missed ? "back" : "hello") + ".webp";
-  $("#line").textContent = missed
-    ? "“There you are. I was beginning to think I’d have to do these myself.”"
-    : first;
-  $("#react").textContent = missed ? "Back to day one →" : "Missed a day? →";
+  $(".cliff img").alt = missed
+    ? "Cliff welcoming you back with open arms"
+    : "Cliff waving";
+  $("#line").textContent = missed ? "“Good to see you back.”" : first;
+  $("#react").textContent = missed ? "Back to the start →" : "Missed a day? →";
 };
 $("#stages").innerHTML = ["Awaken", "Build", "Reclaim", "Thrive"]
   .map(
@@ -141,10 +142,10 @@ $("#stages").innerHTML = ["Awaken", "Build", "Reclaim", "Thrive"]
       name +
       "</span></summary>" +
       [
-        "Learn the exercises, record your starting score and build a daily habit.",
-        "Add breathing training and optional workouts. Review your first six months.",
-        "Compare your nights and try longer walks or outings when you feel ready.",
-        "Choose the routine you want to keep after week 52.",
+        "Learn the airway exercises and make them a daily habit.",
+        "Strengthen your breathing, and your body if you choose. Work towards quieter nights.",
+        "Aim for better sleep and more energy for the things you’ve been skipping.",
+        "Keep the habits going for a more active life.",
       ][i] +
       "</details>",
   )
@@ -196,7 +197,8 @@ form.onsubmit = async (event) => {
     });
     if (response.status === 429) {
       statusLine.textContent =
-        "Too many attempts. Please wait a minute before trying again.";
+        "Too many attempts. Please wait a minute and try again, or send us an email below.";
+      draft(data);
       return;
     }
     if (!response.ok || (await response.json()).accepted !== true)
@@ -213,6 +215,15 @@ form.onsubmit = async (event) => {
   } catch {
     statusLine.textContent =
       "We couldn’t confirm your request. Try again or send us an email below.";
+    draft(data);
+  } finally {
+    clearTimeout(timeout);
+    form.inert = false;
+    submit.disabled = false;
+  }
+};
+function draft(data) {
+  {
     const body = [
       "Hi Craig,",
       "I’d like to test Breathe Strong.",
@@ -229,9 +240,5 @@ form.onsubmit = async (event) => {
       "&body=" +
       encodeURIComponent(body);
     $("#fallback").hidden = false;
-  } finally {
-    clearTimeout(timeout);
-    form.inert = false;
-    submit.disabled = false;
   }
-};
+}

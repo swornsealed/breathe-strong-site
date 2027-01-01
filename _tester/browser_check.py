@@ -25,6 +25,8 @@ t.set_default_timeout(3000)
 t.evaluate('document.fonts.ready')
 for w,h in [(360,800),(375,667),(390,844),(412,915),(430,932),(1024,768),(1181,800),(1440,900)]:
  t.set_viewport_size({'width':w,'height':h})
+ # Pictures further down load as they come into view, so visit the whole page first.
+ t.evaluate("""async()=>{for(let y=0;y<document.body.scrollHeight;y+=400){scrollTo(0,y);await new Promise(r=>setTimeout(r,50))}await Promise.all(Array.from(document.images).map(i=>i.decode().catch(()=>{})));scrollTo(0,0)}""")
  print(w,t.evaluate("""()=>[document.body.scrollWidth,document.body.scrollHeight,document.querySelector('header .row').scrollWidth,document.querySelector('.brand').offsetHeight,Array.from(document.querySelectorAll('a[href^="#"]')).filter(a=>!document.querySelector(a.hash)).map(a=>a.hash),Array.from(document.images).filter(i=>!i.naturalWidth).map(i=>i.src)]"""))
  assert t.evaluate('document.body.scrollWidth <= innerWidth')
  assert t.evaluate('Array.from(document.images).every(i=>i.naturalWidth>0)')

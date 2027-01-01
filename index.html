@@ -43,14 +43,14 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="home.css?v=20270101" />
+    <link rel="stylesheet" href="home.css?v=20270101b" />
     <link
       rel="alternate"
       type="text/plain"
       href="/llms.txt"
       title="Summary for AI assistants"
     />
-    <script src="home.js?v=20270101" defer></script>
+    <script src="home.js?v=20270101b" defer></script>
     <link rel="preload" as="image" href="img/coast.webp" fetchpriority="high" />
     <script type="application/ld+json">
       {
@@ -233,6 +233,7 @@
           <h2>When did being tired <em>become normal?</em></h2>
           <img
             class="wide"
+            loading="lazy"
             src="img/kitchen.webp"
             alt="A tired man sitting with his coffee"
           />
@@ -394,12 +395,12 @@
       </section>
       <section class="cliff">
         <div class="row">
-          <img src="img/cliff-hello.webp" alt="Cliff waving" />
+          <img loading="lazy" src="img/cliff-hello.webp" alt="Cliff waving" />
           <div>
             <small>Your daily coach</small>
             <h2>Meet <em>Cliff.</em></h2>
             <p id="line">
-              “Morning. I’ll do the counting. You do the breathing.”
+              “Hi, I’m Cliff. Let’s get started.”
             </p>
             <button id="react">Missed a day? →</button>
           </div>
@@ -413,6 +414,7 @@
           </div>
           <img
             class="wide"
+            loading="lazy"
             src="img/flight.webp"
             alt="Night sky through an aircraft window"
           />
@@ -431,7 +433,7 @@
             </p>
             <a class="author" href="story.html"
               ><img src="img/craig.webp" alt="Craig" /><span
-                >Craig MacKenzie
+                >Craig
                 <aside>Medical Scientist & Founder</aside></span
               >Read my story →</a
             >
@@ -661,7 +663,8 @@
               <summary>Where is my data stored?</summary>
               <p>
                 Keep your logs on your phone with no account, or sign in with
-                Apple or Google for optional cloud sync. Read the privacy policy
+                Apple or Google for optional cloud sync.
+                <a href="privacy.html">Read the privacy policy →</a>
               </p>
             </details>
             <details>

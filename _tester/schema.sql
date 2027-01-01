@@ -9,5 +9,8 @@ CREATE TABLE IF NOT EXISTS applications (
  watch_interest TEXT,
  consent_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
  consent_version TEXT NOT NULL DEFAULT 'tester-v1',
+ status TEXT NOT NULL DEFAULT 'new',
+ invited_at TEXT,
+ notes TEXT,
  UNIQUE(email,platform)
 );
