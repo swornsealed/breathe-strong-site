@@ -43,14 +43,34 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="home.css?v=20270101b" />
+    <script>
+      if (matchMedia("(max-width:780px)").matches)
+        document.documentElement.classList.add("phone");
+    </script>
+    <style>
+      html.phone:not(.ready) body {
+        visibility: hidden;
+      }
+    </style>
+    <link
+      id="css-desk"
+      rel="stylesheet"
+      href="style.css?v=20270101a"
+      media="(min-width:781px)"
+    />
+    <link
+      id="css-phone"
+      rel="stylesheet"
+      href="home.css?v=20270101c"
+      media="(max-width:780px)"
+    />
+    <noscript><link rel="stylesheet" href="style.css?v=20270101a" /></noscript>
     <link
       rel="alternate"
       type="text/plain"
       href="/llms.txt"
       title="Summary for AI assistants"
     />
-    <script src="home.js?v=20270101b" defer></script>
     <link rel="preload" as="image" href="img/coast.webp" fetchpriority="high" />
     <script type="application/ld+json">
       {
@@ -156,7 +176,172 @@
       }
     </script>
   </head>
-  <body>
+  <body><a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html"><svg viewBox="0 0 50 45" width="42" aria-hidden="true" fill="currentColor"><path d="M21 12C18 4 4 17 3 34Q2 44 11 41L19 38Q23 36 22 29ZM29 12C32 4 46 17 47 34Q48 44 39 41L31 38Q27 36 28 29Z"/><path d="M25 3V16M25 14L18 22M25 14L32 22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/></svg>BREATHE STRONG</a><button id="menu" aria-controls="nav" aria-expanded="false">Menu</button><nav id="nav"><a href="index.html#how">How it works</a><a href="index.html#journey">The program</a><a href="cliff.html">Meet Cliff</a><a href="watch.html">Watches</a><a href="science.html">Science</a><a href="story.html">My story</a><a href="journal.html">Journal</a><a href="index.html#faq">FAQ</a></nav><a class="outline" href="index.html#tester">Join free testing</a></header>
+<main id="main">
+<section class="split hero">
+<div class="copy"><div class="tag">For men over 40 who snore</div>
+<h1>Snore less.<br>Sleep better.<br><em>Reclaim your life.</em></h1>
+<p>Start with 13 minutes of guided tongue and throat exercises a day. Add fitness sessions and track your snoring over time.</p>
+<div class="actions"><a class="cta" href="#tester">Join free testing →</a><a href="#how">See how it works ↓</a></div>
+<small>iPhone and Android · No payment required</small>
+<p class="alongside"><b>Already have a treatment from your doctor?</b> You can train alongside it. Breathe Strong is a fitness program, not a replacement. <u>Keep using yours as prescribed.</u> <a href="#faq">More in the FAQ</a></p>
+</div><div class="scene"><img width="1254" height="1254" class="photo" src="img/coast.webp" alt="" fetchpriority="high"><div class="phone"><img width="600" height="1287" class="screen" src="img/home2.webp" alt="Breathe Strong Home screen with sample data"></div></div>
+</section>
+<section class="split reverse"><div class="copy"><h2>When did being tired <em>become normal?</em></h2>
+<p>You used to look forward to Saturday morning.</p><p>Now you’re on your second coffee, wondering if you’ve got the energy for the walk you promised you’d take together.</p>
+<p>One missed walk becomes a few. Before long, you stop making plans and start putting it down to getting older.</p>
+<strong>What if you could start with one small change?</strong><a class="link" href="#how">See how airway training works →</a></div><img width="758" height="820" class="photo" src="img/kitchen.webp" alt="" loading="lazy"></section>
+<section class="split cool" id="how"><div class="copy"><div class="tag">The science of snoring</div><h2>What happens to your airway <em>while you sleep?</em></h2><p>As you fall asleep, your throat muscles relax. That can narrow the space behind your tongue.</p>
+<p id="airInfo" aria-live="polite">As air moves through that smaller space, soft tissues can vibrate. That’s the sound of snoring.</p><div class="switch" aria-label="Airway illustration" role="group"><button aria-pressed="false">Open airway</button><button aria-pressed="true">Narrower airway</button></div>
+<a class="link" href="#press">How tongue and throat training works →</a></div>
+<div class="diagram"><img width="860" height="900" class="base" src="img/airway-narrow-v4.webp" alt="Narrower airway with less space behind the soft palate and tongue base." loading="lazy"><p class="scale">Simplified illustration. Not to scale.</p></div></section>
+<section class="split reverse" id="press"><div class="copy"><div class="tag">Guided airway training</div><h2>Try the <em>tongue press.</em></h2><p>One movement from the 13-minute routine. The app demonstrates each exercise and keeps time for you.</p>
+<div class="steps"><button>1. Set up</button><button>2. Press</button><button>3. Relax</button></div><p id="cue" aria-live="polite"></p>
+<button id="play" class="cta blue">▶ Play demonstration</button>
+<a class="link" href="#day">See a day in the app →</a></div>
+<div class="diagram"><img width="854" height="900" class="base" src="img/press.webp" alt="Tongue press illustration" loading="lazy">
+<svg viewBox="0 0 854 900" aria-hidden="true"><defs><linearGradient id="muscle" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#93ebff"/><stop offset=".5" stop-color="#189dac"/><stop offset="1" stop-color="#166881"/></linearGradient><linearGradient id="cavity" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#0b2a4a"/><stop offset="1" stop-color="#1a4f78"/></linearGradient><filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.2"/></filter><filter id="edge2" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="4"/></filter></defs><path id="shadow" fill="url(#cavity)" filter="url(#edge2)" d="M405 487 Q448 398 580 388 Q622 384 638 408 Q622 437 600 490 L492 533Z"/>
+<g id="tongue"><path fill="url(#muscle)" filter="url(#edge)" d="M398 507 Q439 422 546 401 Q612 386 644 410 Q620 454 616 480 Q579 562 437 539Z"/><path fill="none" stroke="#d8f8ff" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#edge)" d="M420 478 Q462 420 548 406 Q600 396 632 410"/></g>
+<path id="glow" stroke="#ffbc50" stroke-width="8" stroke-linecap="round" d="M470 433 Q596 362 644 410"/></svg>
+<p class="scale">Simplified illustration. Not to scale.</p></div></section>
+<section class="split cool" id="day"><div class="copy"><div class="tag">Your daily plan</div><h2>A day with <em>Breathe Strong</em></h2>
+<div class="times"><button><b>Morning</b>Review last night’s snore score and your sleep data.</button><button><b>Airway routine</b>Follow each tongue and throat exercise, with a timer for every move.</button><button><b>On your watch</b>Leave the phone on the bench. Your watch counts each breath and hold, and buzzes when to work and rest.</button><button><b>During the day</b>Do your breathing training. Strength and cardio sessions are there if you want them.</button><button><b>Evening</b>Wind down, answer a short before-bed check and set your phone to record.</button><button><b>Over time</b>See how your snore score compares with where you started, and what your own nights point to.</button></div>
+<small>Allow about 35 minutes for the airway and breathing routines and the wind-down. Strength and cardio are optional. App screens show example data. Sleep, heart rate and oxygen figures need a connected watch or ring. <a href="watch.html">See which watches work</a>.</small><a class="link" href="#journey">Explore the 52-week program →</a></div>
+<div class="scene"><img width="589" height="900" class="photo" src="img/day.webp" alt="" loading="lazy"><div class="phone"><img width="600" height="1287" class="screen" src="img/app3-morning.webp" alt="Last night’s snore score and sleep data with example data" loading="lazy"></div><a class="watch" href="watch.html" tabindex="-1" aria-hidden="true"><img width="599" height="754" src="img/watch-apple-device.webp" alt="" loading="lazy"></a></div></section>
+<section id="journey" class="pad"><h2>Your <em>52‑week journey</em></h2><p>A year of breathing better, aiming for quieter nights and a more active life. Every 13 weeks, review your progress and plan your next step.</p>
+<div class="stages"><button aria-controls="weekInfo"><img width="365" height="406" class="thumb" src="img/stage0.webp" alt="" loading="lazy"><small>Weeks 1–13</small><b>Awaken</b>Learn the airway exercises and make them a daily habit.</button><button aria-controls="weekInfo"><img width="365" height="406" class="thumb" src="img/journey-1.webp" alt="" loading="lazy"><small>Weeks 14–26</small><b>Build</b>Strengthen your breathing, and your body if you choose. Work towards quieter nights.</button><button aria-controls="weekInfo"><img width="365" height="406" class="thumb" src="img/journey-2.webp" alt="" loading="lazy"><small>Weeks 27–39</small><b>Reclaim</b>Aim for better sleep and more energy for the things you’ve been skipping.</button><button aria-controls="weekInfo"><img width="365" height="406" class="thumb" src="img/journey-3.webp" alt="" loading="lazy"><small>Weeks 40–52</small><b>Thrive</b>Keep the habits going for a more active life.</button></div>
+<div class="week"><label for="slider" id="weekLabel">Week 1</label><input id="slider" type="range" min="1" max="52" value="1"><div id="weekInfo" aria-live="polite"><span>Learn the tongue and throat exercises, practise your technique and record your starting snore score.</span><span>Keep the airway routine daily and step up your breathing training. Week 26 is a lighter week for the halfway review.</span><span>Keep tracking your nights against where you started. Add longer walks or outings if you want them.</span><span>Choose a full or minimum week. Review the year at week 52 and continue with a maintenance plan.</span></div></div>
+<a class="link" href="#levels">Find your starting level →</a><a class="link" href="cliff.html">Meet Cliff →</a></section>
+<section class="split reverse" id="levels"><div class="copy"><div class="tag">Personalised training</div><h2>Find your <em>starting level.</em></h2><p>A short fitness check in the app suggests a starting level for strength and cardio separately.</p>
+<div class="level"><svg class="bars" viewBox="0 0 29 24" aria-hidden="true"><rect x="0" y="16" width="7" height="8" rx="1.5" fill="#064ad9"/><rect x="11" y="9" width="7" height="15" rx="1.5" fill="#c9dcf7"/><rect x="22" y="2" width="7" height="22" rx="1.5" fill="#c9dcf7"/></svg><div><b>Foundation</b>Start here if you’re new to exercise or coming back after a break.</div></div><div class="level"><svg class="bars" viewBox="0 0 29 24" aria-hidden="true"><rect x="0" y="16" width="7" height="8" rx="1.5" fill="#064ad9"/><rect x="11" y="9" width="7" height="15" rx="1.5" fill="#064ad9"/><rect x="22" y="2" width="7" height="22" rx="1.5" fill="#c9dcf7"/></svg><div><b>Standard</b>Build on a routine you already follow most weeks.</div></div><div class="level"><svg class="bars" viewBox="0 0 29 24" aria-hidden="true"><rect x="0" y="16" width="7" height="8" rx="1.5" fill="#064ad9"/><rect x="11" y="9" width="7" height="15" rx="1.5" fill="#064ad9"/><rect x="22" y="2" width="7" height="22" rx="1.5" fill="#064ad9"/></svg><div><b>Advanced</b>Take on longer or more demanding sessions if you train regularly.</div></div>
+<p>You can mix levels. Try Foundation for strength and Standard for cardio, for example.</p></div><img width="640" height="900" class="photo" src="img/levels.webp" alt="" loading="lazy"></section>
+<section id="story" class="split night"><div class="copy"><div class="tag">My story</div><h2 class="lead">I was exhausted and desperate to sleep. Every time I drifted off, my own snoring woke me.</h2>
+<p>I was somewhere in the middle of a 15-hour overnight flight when frustration turned into curiosity.</p>
+<p class="ask">What was actually happening in those few seconds between being awake and falling asleep?</p>
+<p>For the rest of the journey, I paid close attention to what I could feel each time I drifted off: the changes in my breathing, the position of my tongue and the sensation at the back of my throat.</p>
+<p>After more than 39 hours of travel, I was fairly certain I understood what was happening. I also had a theory about what I could do about it.</p>
+<p>As a medical scientist, I needed to know whether the evidence supported it.</p>
+<p class="close">What I discovered would change the way I thought about snoring — and lead me to develop Breathe Strong.</p>
+<small><b>Craig</b>Founder &amp; Developer<br>Medical Scientist | Australia</small><a class="link" href="story.html">Read my story →</a></div><img width="793" height="900" class="photo" src="img/flight.webp" alt="" loading="lazy"></section>
+<section class="split" id="evidence"><div class="copy"><div class="tag">Evidence and safety</div><h2>The first signs of <em>change.</em></h2>
+<p>“As I developed Breathe Strong, I tried the exercises myself. Four weeks in, I’d stopped waking myself up with my snoring. My partner really noticed the difference.”</p>
+<p class="who"><strong>Craig</strong>Founder &amp; Developer</p>
+<p>In a small randomised trial published in <cite>CHEST</cite>, researchers measured how often people snored before and after three months of daily tongue and throat exercises.</p>
+<p><strong>In the exercise group, the median fell from 99.5 to 48.2 snores per hour.</strong></p>
+<p>The trial tested tongue and throat exercises, not the full Breathe Strong program. Individual results vary.</p>
+<a href="https://doi.org/10.1378/chest.14-2953">Ieto et al., CHEST, 2015 ↗</a><a class="link" href="science.html">Explore the science and safety guide →</a></div><img width="790" height="763" class="photo" src="img/sleep.webp" alt="" loading="lazy"></section>
+<div class="notice"><b>When to see your doctor</b>If you wake up gasping, feel very sleepy during the day or someone notices pauses in your breathing, speak with your doctor.</div>
+<section class="split reverse" id="tester"><div class="copy"><div class="tag">Early access</div><h2>Help shape <em>Breathe Strong.</em></h2><p>Try the full program free during testing. Tell us what works for you and what we could make easier.</p>
+<p><b>Get two months free at launch.</b> No payment details or automatic subscription. <a href="#membership">What happens after testing?</a></p>
+<form method="post" action="/api/testers" hidden>
+            <p>
+              We’ll use these details to organise testing and send your
+              invitation and launch code. Please leave out medical information.
+            </p>
+            <label class="trap" aria-hidden="true"
+              >Website<input name="website" tabindex="-1" autocomplete="off"
+            /></label>
+            <label
+              >First name<input
+                name="firstName"
+                autocomplete="given-name"
+                maxlength="60"
+                required
+                pattern=".*\S.*"
+                placeholder="First name" /></label
+            ><label
+              >Invitation email<input
+                name="email"
+                maxlength="254"
+                autocomplete="email"
+                required
+                type="email"
+                placeholder="you@example.com"
+            /></label>
+            <fieldset>
+              <legend>Which phone do you use?</legend>
+              <label
+                ><input required type="radio" name="platform" value="iPhone" />
+                iPhone</label
+              ><label
+                ><input type="radio" name="platform" value="Android" />
+                Android</label
+              >
+            </fieldset>
+            <label
+              >Phone model (optional)<input
+                name="phoneModel"
+                maxlength="80"
+                placeholder="e.g. iPhone 15 or Galaxy S24"
+            /></label>
+            <label
+              >Which watch do you use?<select id="watch" name="watch" required>
+                <option value="">Choose a device</option>
+                <option value="none">I don’t use a watch</option>
+                <option>Apple Watch</option>
+                <option>Garmin</option>
+                <option>Samsung Galaxy Watch</option>
+                <option>Google Pixel Watch</option>
+                <option>Fitbit</option>
+                <option>Other watch or ring</option>
+              </select></label
+            >
+            <div id="extra" hidden>
+              <label
+                >Watch or ring model (optional)<input
+                  name="watchModel"
+                  maxlength="80"
+                  placeholder="e.g. Forerunner 245 Music" /></label
+              ><label
+                >Interested in testing watch features?<select name="interest">
+                  <option value="">Choose (optional)</option>
+                  <option>Yes</option>
+                  <option>No</option>
+                  <option>Maybe</option>
+                </select></label
+              >
+              <aside>Availability depends on your device.</aside>
+            </div>
+            <label class="agree"
+              ><input required type="checkbox" name="consent" /> I agree to be
+              contacted about testing and have read the
+              <a target="_blank" rel="noopener" href="privacy.html"
+                >privacy policy</a
+              >.</label
+            ><button type="submit" class="cta">
+              Request my free invitation →
+            </button>
+            <p role="status" id="status"></p>
+            <div hidden id="fallback">
+              <a id="mail">Open a draft with my device details →</a>
+              <aside>
+                Send the draft in your email app to complete your request, or
+                write to hello@breathestrong.com.au.
+              </aside>
+            </div>
+          </form>
+          <noscript
+            ><p>
+              Email
+              <a href="mailto:hello@breathestrong.com.au"
+                >hello@breathestrong.com.au</a
+              >
+              with your phone type and watch model, if any, to request an
+              invitation.
+            </p></noscript
+          >
+<div hidden id="done" tabindex="-1">
+            <h3>Thanks, <span></span>!</h3>
+            <p></p>
+            <a href="cliff.html">Meet Cliff →</a>
+          </div>
+</div><img width="730" height="900" class="photo" src="img/beta.webp" alt="" loading="lazy"></section>
+<section id="faq"><div><div class="tag">FAQ</div><h2>Straight <em>answers.</em></h2><p>Still have a question?</p><a href="mailto:hello@breathestrong.com.au">hello@breathestrong.com.au</a></div>
+<div><details open><summary>How much time does it take?</summary><p>The core tongue and throat routine takes about 13 minutes. Allow about 35 minutes for the full daily routines, plus scheduled workouts. A full Foundation week takes roughly 6½ to 8½ hours in total. On a busy day, a two-minute start helps keep the habit going.</p></details><details ><summary>Can I use it alongside a treatment from my doctor?</summary><p>Yes. Breathe Strong is a fitness program that you do alongside any treatment your doctor has prescribed, not in place of it. Keep using your treatment as prescribed. Always ask your doctor before starting any fitness program.</p></details><details ><summary>Do I need a gym or special equipment?</summary><p>No. The daily airway routine needs only a spoon for some of the tongue exercises. The breathing routine uses a handheld breathing trainer, purchased separately. Strength and cardio sessions are optional, and you can do them with bodyweight, household items, dumbbells or gym equipment.</p></details><details ><summary>What if I have an old injury?</summary><p>The app offers exercise swaps and lower-impact options such as cycling and pool sessions. Check with your doctor or physiotherapist if you’re unsure which movements are suitable.</p></details><details ><summary>How does snore tracking work?</summary><p>Start a recording in the phone app at bedtime. Nothing is kept for the first ten minutes, so you can talk and settle. The next morning you can review a snore score, a chart and short audio clips. The app does not save the full night of audio. A score is for tracking trends only. It is not a medical measurement.</p></details><details ><summary>Where is my data stored?</summary><p>Keep your logs on your phone with no account, or sign in with Apple or Google for optional cloud sync. <a href="privacy.html">Read the privacy policy →</a></p></details><details ><summary>How do I get an invitation?</summary><p>Enter your invitation email, phone and watch details in the tester form. We’ll send invitations through Apple TestFlight or Google Play as places become available. If the form is unavailable, email hello@breathestrong.com.au with your device details.</p></details><details id="membership"><summary>What happens when testing ends?</summary><p>Testers receive a code for two months free at launch. Joining the test doesn’t start a subscription. Membership is not open yet and no payments are being taken. Planned pricing is US$9.99 monthly or US$79 annually, subject to confirmation. Your store will show local pricing and renewal terms before you subscribe. Plans renew until cancelled through Apple or Google Play.</p></details></div></section>
+<section class="split night end"><div class="copy"><h2>When did you start accepting <em>less from life?</em></h2><p>The energy you used to have. The adventures you keep putting off. The moments with your family you’re too exhausted to enjoy.</p><p>It doesn’t have to stay that way. A few minutes a day is a place to start.</p><p>You’ve spent decades building a life worth living. It’s time you had the energy to enjoy it.</p><a class="cta" href="#tester">Reclaim your life →</a><small>iPhone and Android · No payment required</small></div><img width="838" height="778" class="photo" src="img/walk.webp" alt="" loading="lazy"></section></main>
+<footer><a class="brand" href="index.html"><svg viewBox="0 0 50 45" width="42" aria-hidden="true" fill="currentColor"><path d="M21 12C18 4 4 17 3 34Q2 44 11 41L19 38Q23 36 22 29ZM29 12C32 4 46 17 47 34Q48 44 39 41L31 38Q27 36 28 29Z"/><path d="M25 3V16M25 14L18 22M25 14L32 22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/></svg>BREATHE STRONG</a><div><a href="story.html">About</a> · <a href="about.html">Company and safety</a> · <a href="mailto:hello@breathestrong.com.au">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="science.html#safety">Medical disclaimer</a></div><small>Breathe Strong is a training and tracking app. It cannot diagnose sleep apnoea or replace prescribed treatment.<br>© 2026 Palladium Labs Pty Ltd (ACN&nbsp;704&nbsp;792&nbsp;656, ABN&nbsp;18&nbsp;704&nbsp;792&nbsp;656), trading as Breathe Strong, Queensland, Australia. The Breathe Strong name, program, app and website content are owned by Palladium Labs Pty Ltd. All rights reserved.</small></footer>
+    <template id="phone">
     <a class="skip" href="#main">Skip to content</a>
     <header>
       <div class="row">
@@ -739,5 +924,33 @@
         content are owned by Palladium Labs Pty Ltd. All rights reserved.</small
       >
     </footer>
+  </template>
+    <script>
+      (function () {
+        var d = document,
+          m = matchMedia("(max-width:780px)"),
+          phone = m.matches;
+        if (phone) d.body.replaceChildren(d.getElementById("phone").content);
+        d.getElementById("css-desk").media = phone ? "not all" : "all";
+        d.getElementById("css-phone").media = phone ? "all" : "not all";
+        d.documentElement.classList.add("ready");
+        (phone ? ["home.js?v=20270101c"] : ["app.js?v=20270101a"])
+          .concat("tester.js?v=20270101a")
+          .forEach(function (src) {
+            var s = d.createElement("script");
+            s.src = src;
+            s.async = false;
+            d.body.appendChild(s);
+          });
+        if (phone && location.hash.length > 1) {
+          var t = d.getElementById(location.hash.slice(1));
+          if (t) t.scrollIntoView();
+        }
+        // Turning a phone or resizing across the breakpoint: show the other layout, unless the form is part filled.
+        m.addEventListener("change", function () {
+          if (!window.bsTyped) location.reload();
+        });
+      })();
+    </script>
   </body>
 </html>

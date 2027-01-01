@@ -52,13 +52,6 @@ function week(){
 slider.oninput=week
 all('.stages button').forEach((b,i)=>b.onclick=()=>{slider.value=i*13+1;week()})
 week()
-function platform(){
- const p=$('input[name=platform]:checked').value
- $('#request').href='mailto:hello@breathestrong.com.au?subject='+encodeURIComponent('Breathe Strong tester ('+p+')')+'&body='+encodeURIComponent('Hi Craig,\n\nI’d like to test Breathe Strong on '+p+'. Please send me an invitation.\n')
- $('#instructions').textContent='Opens your email app. Send the draft to request an invite through '+(p==='iPhone'?'Apple TestFlight.':'Google Play.')
-}
-all('input[name=platform]').forEach(r=>r.onchange=platform)
-platform()
 function expand(){if(location.hash==='#membership')$('#membership').open=true}
 addEventListener('hashchange',expand);expand()
 $('a[href="#membership"]').onclick=()=>$('#membership').open=true

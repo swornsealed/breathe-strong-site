@@ -263,3 +263,27 @@ footer small{font-size:.84em}
 /* eight menu links: keep them on one line on smaller laptops */
 nav a,header .outline{white-space:nowrap}
 @media(min-width:1081px) and (max-width:1380px){nav{gap:1.25vw;font-size:.86em}header .outline{font-size:.86em}}
+/* Tester form on the homepage */
+#tester form{margin-top:1.4em;display:grid;grid-template-columns:1fr 1fr;gap:.9em 1em;background:var(--ice);border:1px solid #cfe0f5;border-radius:18px;padding:1.3em;font-size:.92rem}
+#tester form[hidden],#extra[hidden],#fallback[hidden],#done[hidden]{display:none}
+#tester form>*{grid-column:1/-1;margin:0;min-width:0}
+#tester form>label:not(.agree){grid-column:auto;align-self:end}
+#tester form label{display:block;font-weight:700}
+#tester form input:not([type=radio]):not([type=checkbox]),#tester form select{display:block;width:100%;margin-top:.35em;padding:.65em .75em;border:1.5px solid #b4cef2;border-radius:10px;background:#fff;font:inherit;font-weight:400;color:inherit;cursor:text}
+#tester form select{cursor:pointer}
+#tester form fieldset{display:flex;flex-wrap:wrap;gap:.6em}
+#tester form legend{margin-bottom:.35em}
+#tester form fieldset label{background:#fff;padding:.55em}
+#tester form fieldset label:has(:checked){background:#fff}
+#tester form .trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#extra{display:grid;grid-template-columns:1fr 1fr;gap:.9em 1em}
+#extra label{align-self:end}
+#extra aside,#fallback aside{grid-column:1/-1;font-size:.84rem;margin-top:.3em}
+#tester form .agree{font-weight:400}
+#tester form .agree a,#fallback a{font-weight:700;color:var(--blue)}
+#tester form .cta{width:100%;border:0;font:inherit;font-weight:800;text-align:center;cursor:pointer}
+#tester form .cta:disabled{opacity:.6}
+#status:empty{display:none}
+#done{margin-top:1.4em;background:var(--ice);border:1px solid #cfe0f5;border-radius:18px;padding:1.5em}
+#done h3{font-size:1.5em;letter-spacing:-.03em}
+#done a{font-weight:700;color:var(--blue)}

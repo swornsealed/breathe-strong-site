@@ -2,6 +2,10 @@
 
 GitHub Pages serves the static homepage. The same-origin POST /api/testers goes to a separate Cloudflare Worker. D1 holds a private intake queue. The Worker neither sends emails nor enrols anyone in a store. Only an authorised operator with D1 access can review the queue and issue invitations. No health data is requested. The public endpoint has no read operation.
 
+## Two layouts, one page
+
+index.html carries both homepage layouts. Screens wider than 780px keep the existing desktop page (style.css and app.js). Screens up to 780px get the phone design (home.css and home.js), which is held in a template at the end of the page and swapped in by a short script. Both use the same form and tester.js. Crossing 780px reloads the page into the other layout unless the form is part filled. Change desktop wording in the main body and phone wording in the template.
+
 ## Local checks
 
 Run from the repository root with Node 24.
