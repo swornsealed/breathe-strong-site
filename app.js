@@ -36,7 +36,7 @@ const screens=['morning','airway','airway','train','bedcheck','progress']
 all('.times button').forEach((b,i)=>b.onclick=()=>{
  select('.times button',i)
  const shot=$('#day .screen')
- shot.src='img/app3-'+screens[i]+'.webp'
+ shot.src='img/app4-'+screens[i]+'.webp'
  $('#day').classList.toggle('wrist',i===2)
  shot.alt=['Last night’s snore score and sleep data','Airway routine exercise with a timer','Airway routine on the phone, with an Apple Watch showing Cliff on the breathing screen','Daily training list','Before-bed check','Snore score trend since the start'][i]+' with example data'
 })

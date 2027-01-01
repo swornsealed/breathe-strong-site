@@ -64,12 +64,12 @@ all(".steps button").forEach(
 pose(0);
 const slides = [
   [
-    "app3-morning",
+    "app4-morning",
     "How was last night?",
     "Review your snore score over breakfast. Connect a compatible watch or ring to see your sleep data too.",
   ],
   [
-    "app3-airway",
+    "app4-airway",
     "Your 13-minute routine",
     "Follow the exercises on screen. The timer tells you when to press, hold and relax.",
   ],
@@ -79,17 +79,17 @@ const slides = [
     "A compatible watch can guide you through each hold and buzz when it’s time to rest.",
   ],
   [
-    "app3-train",
+    "app4-train",
     "Make time to move",
     "Choose a strength or cardio session that suits your fitness level and the time you have.",
   ],
   [
-    "app3-bedcheck",
+    "app4-bedcheck",
     "Settle in for the night",
     "Wind down, check in and start your recording before you go to sleep.",
   ],
   [
-    "app3-progress",
+    "app4-progress",
     "Look back at your progress",
     "Compare your recent nights with where you started. Look for patterns over time.",
   ],
