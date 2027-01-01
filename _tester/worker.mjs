@@ -36,8 +36,34 @@ function valid(d) {
     ["", "Yes", "No", "Maybe"].includes(d.interest ?? "")
   );
 }
+// Tells the owner about a new application. The address it goes to is held in Cloudflare, not in this file.
+async function notify(env, row) {
+  if (!env.ALERT || !env.ALERT_TO) return;
+  const [firstName, email, platform, phoneModel, watch, watchModel, interest] =
+    row;
+  await env.ALERT.send({
+    from: { email: "hello@breathestrong.com.au", name: "Breathe Strong testers" },
+    to: env.ALERT_TO,
+    replyTo: email,
+    subject: "New tester application: " + firstName + " (" + platform + ")",
+    text: [
+      "A new tester application has arrived.",
+      "",
+      "Name: " + firstName,
+      "Email: " + email,
+      "Phone: " + platform + (phoneModel ? ", " + phoneModel : ""),
+      "Watch: " +
+        (watch === "none" ? "No watch" : watch) +
+        (watchModel ? ", " + watchModel : ""),
+      "Test watch features: " + (interest || "Not answered"),
+      "",
+      "Reply to this email to write to the applicant.",
+      "The full list is in Cloudflare: D1 > breathe-strong-testers > Console.",
+    ].join("\n"),
+  });
+}
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname != "/api/testers") return reply(404);
     if (request.method !== "POST") return reply(405);
@@ -78,19 +104,26 @@ export default {
         return reply(429);
       const wearable = d.watch !== "none";
       // A retry must never overwrite someone else's application or reveal membership.
+      const row = [
+        d.firstName.trim(),
+        d.email.trim().toLowerCase(),
+        d.platform,
+        d.phoneModel?.trim() || null,
+        d.watch,
+        wearable ? d.watchModel?.trim() || null : null,
+        wearable ? d.interest || null : null,
+      ];
       const result = await env.DB.prepare(
         "INSERT INTO applications(first_name,email,platform,phone_model,watch,watch_model,watch_interest) VALUES(?,?,?,?,?,?,?) ON CONFLICT(email,platform) DO NOTHING",
       )
-        .bind(
-          d.firstName.trim(),
-          d.email.trim().toLowerCase(),
-          d.platform,
-          d.phoneModel?.trim() || null,
-          d.watch,
-          wearable ? d.watchModel?.trim() || null : null,
-          wearable ? d.interest || null : null,
-        )
+        .bind(...row)
         .run();
+      // Only a new row sends an alert, and a failed alert never fails the application.
+      if (result.success && result.meta?.changes > 0) {
+        const alert = notify(env, row).catch(() => {});
+        if (ctx?.waitUntil) ctx.waitUntil(alert);
+        else await alert;
+      }
       return reply(result.success ? 200 : 503);
     } catch {
       return reply(503);

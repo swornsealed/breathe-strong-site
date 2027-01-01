@@ -1,6 +1,6 @@
 # Breathe Strong tester intake
 
-GitHub Pages serves the static homepage. The same-origin POST /api/testers goes to a separate Cloudflare Worker. D1 holds a private intake queue. The Worker neither sends emails nor enrols anyone in a store. Only an authorised operator with D1 access can review the queue and issue invitations. No health data is requested. The public endpoint has no read operation.
+GitHub Pages serves the static homepage. The same-origin POST /api/testers goes to a separate Cloudflare Worker. D1 holds a private intake queue. The Worker emails the owner when a new application arrives. It does not email applicants or enrol anyone in a store. Only an authorised operator with D1 access can review the queue and issue invitations. No health data is requested. The public endpoint has no read operation.
 
 ## Two layouts, one page
 
@@ -58,11 +58,13 @@ Verify both hostnames with an authorised synthetic application, using a matching
 Set up through the Cloudflare API rather than Wrangler, with the same settings as wrangler.example.json.
 
 - D1 database `breathe-strong-testers`, Oceania region, table `applications` from schema.sql.
-- Worker `breathe-strong-testers` running worker.mjs, with the DB and LIMITER bindings. Its workers.dev address and preview addresses are off.
+- Worker `breathe-strong-testers` running worker.mjs, with the DB, LIMITER, ALERT and ALERT_TO bindings. Its workers.dev address and preview addresses are off.
 - Routes `breathestrong.com.au/api/testers` and `www.breathestrong.com.au/api/testers`. No other route exists on the zone.
 - Verified with synthetic applications on both hostnames and through the form in a browser. The synthetic rows were then removed, so the table started empty.
 
-To change the Worker later, upload worker.mjs again with the same two bindings, or use Wrangler with a filled-in wrangler.json.
+- New-application alert: each new application sends one email to the address that hello@breathestrong.com.au forwards to. That address is held only in Cloudflare (the ALERT send-email binding and the ALERT_TO text binding), never in this repository. Replying to an alert writes to the applicant. A repeat application sends nothing, and a failed alert never fails an application.
+
+To change the Worker later, upload worker.mjs again with the same four bindings, or use Wrangler with a filled-in wrangler.json.
 
 ## Managing applications
 

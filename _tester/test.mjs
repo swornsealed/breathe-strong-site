@@ -5,14 +5,17 @@ import { readFileSync } from "node:fs";
 import worker from "./worker.mjs";
 const db = new DatabaseSync(":memory:");
 db.exec(readFileSync(new URL("schema.sql", import.meta.url), "utf8"));
+const alerts = [];
 const env = {
+  ALERT: { send: async (m) => alerts.push(m) },
+  ALERT_TO: "owner@example.com",
   LIMITER: { limit: () => ({ success: true }) },
   DB: {
     prepare: (sql) => ({
       bind: (...args) => ({
         run() {
-          db.prepare(sql).run(...args);
-          return { success: true };
+          const { changes } = db.prepare(sql).run(...args);
+          return { success: true, meta: { changes } };
         },
       }),
     }),
@@ -54,6 +57,23 @@ test("one row per email and platform, wearable details conditional", async () =>
       ["Demo", null, null],
     ],
   );
+  // One alert per new application, none for the repeat.
+  assert.equal(alerts.length, 2);
+  assert.equal(alerts[0].to, "owner@example.com");
+  assert.equal(alerts[0].replyTo, "test@example.com");
+  assert.match(alerts[0].text, /Watch: Garmin, 245 Music/);
+  assert.match(alerts[1].text, /Watch: No watch/);
+});
+test("a failed alert does not fail the application", async () => {
+  const broken = {
+    ...env,
+    ALERT: {
+      send: async () => {
+        throw Error("mail down");
+      },
+    },
+  };
+  assert.equal((await post({ email: "other@example.com" }, broken)).status, 200);
 });
 test("invalid and oversized inputs", async () => {
   for (const input of [
@@ -79,4 +99,5 @@ test("private, rate limited, fails closed", async () => {
     429,
   );
   assert.equal((await post({}, { LIMITER: env.LIMITER })).status, 503);
+  assert.equal(alerts.length, 2);
 });
